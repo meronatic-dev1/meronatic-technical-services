@@ -142,7 +142,7 @@ const Quote = () => {
 
       const mockOffer = {
         id: 1,
-        company: "Multifagro",
+        company: "Meronatic Technical Services",
         rating: 4.9,
         reviews: 342,
         price: basePrice,

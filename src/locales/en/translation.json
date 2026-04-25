@@ -41,7 +41,7 @@
       },
       "step2": {
         "title": "Get Quote",
-        "description": "Receive your quote from Multifagro with transparent pricing and service details."
+        "description": "Receive your quote from Meronatic Technical Services with transparent pricing and service details."
       },
       "step3": {
         "title": "Book & Relax",
@@ -92,7 +92,7 @@
     }
   },
   "valueProps": {
-    "title": "Why Choose Multifagro",
+    "title": "Why Choose Meronatic Technical Services",
     "subtitle": "We make moving simple, safe, and stress-free",
     "items": {
       "insured": {
@@ -178,12 +178,12 @@
     "contactSupport": "Contact our support team",
     "items": {
       "q1": {
-        "question": "How does Multifagro work?",
-        "answer": "Simply fill out our quick form with your moving details. You'll receive a detailed quote from Multifagro within minutes. Review the pricing and book directly through our platform. It's that easy!"
+        "question": "How does Meronatic Technical Services work?",
+        "answer": "Simply fill out our quick form with your moving details. You'll receive a detailed quote from Meronatic Technical Services within minutes. Review the pricing and book directly through our platform. It's that easy!"
       },
       "q2": {
-        "question": "Is Multifagro insured?",
-        "answer": "Yes! Multifagro is fully licensed, insured, and our team members are background-checked. We maintain strict quality standards for all our services."
+        "question": "Is Meronatic Technical Services insured?",
+        "answer": "Yes! Meronatic Technical Services is fully licensed, insured, and our team members are background-checked. We maintain strict quality standards for all our services."
       },
       "q3": {
         "question": "How much does a move cost?",
@@ -191,11 +191,11 @@
       },
       "q4": {
         "question": "Can I get help with packing?",
-        "answer": "Absolutely! Multifagro offers professional packing services. You can add packing, unpacking, and packing materials when requesting your quote."
+        "answer": "Absolutely! Meronatic Technical Services offers professional packing services. You can add packing, unpacking, and packing materials when requesting your quote."
       },
       "q5": {
         "question": "What if something gets damaged?",
-        "answer": "Multifagro carries comprehensive insurance. In the rare event of damage, you're fully covered. Simply contact us and we'll help facilitate the process."
+        "answer": "Meronatic Technical Services carries comprehensive insurance. In the rare event of damage, you're fully covered. Simply contact us and we'll help facilitate the process."
       },
       "q6": {
         "question": "How far in advance should I book?",
@@ -213,7 +213,7 @@
   },
   "finalCTA": {
     "title": "Ready to Make Your Move?",
-    "subtitle": "Join thousands of satisfied customers who chose Multifagro for their relocation needs",
+    "subtitle": "Join thousands of satisfied customers who chose Meronatic Technical Services for their relocation needs",
     "benefits": [
       "Get offer",
       "Book in minutes",
@@ -229,13 +229,13 @@
       "testimonial1": {
         "name": "Klaus Huber",
         "city": "Zurich",
-        "text": "Moving with Multifagro was seamless. The team was professional, punctual, and handled everything with care. Highly recommended!",
+        "text": "Moving with Meronatic Technical Services was seamless. The team was professional, punctual, and handled everything with care. Highly recommended!",
         "date": "2 weeks ago"
       },
       "testimonial2": {
         "name": "Séverine Moreau",
         "city": "Geneva",
-        "text": "I was dreading the move, but Multifagro made it so easy! Got a quote instantly and the service was perfect for my budget.",
+        "text": "I was dreading the move, but Meronatic Technical Services made it so easy! Got a quote instantly and the service was perfect for my budget.",
         "date": "1 month ago"
       },
       "testimonial3": {
@@ -247,7 +247,7 @@
       "testimonial4": {
         "name": "Dr. Anja Keller",
         "city": "Basel",
-        "text": "Professional, reliable, and affordable. The customer support team was always available to answer my questions. Thank you Multifagro!",
+        "text": "Professional, reliable, and affordable. The customer support team was always available to answer my questions. Thank you Meronatic Technical Services!",
         "date": "2 months ago"
       }
     },
@@ -329,7 +329,7 @@
       }
     },
     "whyChoose": {
-      "title": "Why Choose Multifagro",
+      "title": "Why Choose Meronatic Technical Services",
       "subtitle": "We're committed to making your move as smooth and stress-free as possible",
       "items": {
         "licensed": {
@@ -472,8 +472,8 @@
     },
     "story": {
       "title": "Our Story",
-      "paragraph1": "Multifagro was born from a simple observation: moving shouldn't be stressful. After experiencing the challenges of coordinating moves firsthand, our founders realized there had to be a better way.",
-      "paragraph2": "We built Multifagro to be the trusted service that brings transparency, reliability, and peace of mind to every move. By maintaining high standards and providing instant quotes, we've helped thousands of families and businesses relocate with confidence.",
+      "paragraph1": "Meronatic Technical Services was born from a simple observation: moving shouldn't be stressful. After experiencing the challenges of coordinating moves firsthand, our founders realized there had to be a better way.",
+      "paragraph2": "We built Meronatic Technical Services to be the trusted service that brings transparency, reliability, and peace of mind to every move. By maintaining high standards and providing instant quotes, we've helped thousands of families and businesses relocate with confidence.",
       "paragraph3": "Today, we're proud to be Switzerland's leading moving service provider, delivering professional moving services across the country. But we're just getting started."
     },
     "mission": {
@@ -521,7 +521,7 @@
     },
     "cta": {
       "title": "Ready to Experience the Difference?",
-      "subtitle": "Join thousands of satisfied customers who chose Multifagro for their relocation",
+      "subtitle": "Join thousands of satisfied customers who chose Meronatic Technical Services for their relocation",
       "button": "Get Started Today"
     }
   },
@@ -611,7 +611,7 @@
       "namePlaceholder": "John Doe",
       "emailPlaceholder": "ahmed@example.com",
       "phonePlaceholder": "078 XXX XX XX",
-      "privacyNotice": "By submitting this form, you agree to receive quotes from Multifagro. Your information is secure and will not be shared with third parties."
+      "privacyNotice": "By submitting this form, you agree to receive quotes from Meronatic Technical Services. Your information is secure and will not be shared with third parties."
     },
     "validation": {
       "movingFromRequired": "Moving from is required",

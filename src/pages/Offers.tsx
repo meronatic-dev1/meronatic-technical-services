@@ -18,7 +18,7 @@ const Offers = () => {
   const mockOffers = [
     {
       id: 1,
-      company: "Multifagro Standard",
+      company: "Meronatic Technical Services Standard",
       rating: 4.9,
       reviews: 342,
       price: 1250,
@@ -30,7 +30,7 @@ const Offers = () => {
     },
     {
       id: 2,
-      company: "Multifagro Express",
+      company: "Meronatic Technical Services Express",
       rating: 4.8,
       reviews: 289,
       price: 1150,
@@ -42,7 +42,7 @@ const Offers = () => {
     },
     {
       id: 3,
-      company: "Multifagro Premium",
+      company: "Meronatic Technical Services Premium",
       rating: 5.0,
       reviews: 156,
       price: 1450,
@@ -54,7 +54,7 @@ const Offers = () => {
     },
     {
       id: 4,
-      company: "Multifagro Basic",
+      company: "Meronatic Technical Services Basic",
       rating: 4.7,
       reviews: 421,
       price: 1050,

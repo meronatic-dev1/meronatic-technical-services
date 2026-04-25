@@ -41,7 +41,7 @@
       },
       "step2": {
         "title": "Angebot erhalten",
-        "description": "Erhalten Sie Ihr Angebot von Multifagro mit transparenten Preisen und Dienstleistungsdetails."
+        "description": "Erhalten Sie Ihr Angebot von Meronatic Technical Services mit transparenten Preisen und Dienstleistungsdetails."
       },
       "step3": {
         "title": "Buchen & Entspannen",
@@ -92,7 +92,7 @@
     }
   },
   "valueProps": {
-    "title": "Warum Multifagro wählen",
+    "title": "Warum Meronatic Technical Services wählen",
     "subtitle": "Wir machen Umzüge einfach, sicher und stressfrei",
     "items": {
       "insured": {
@@ -178,12 +178,12 @@
     "contactSupport": "Kontaktieren Sie unser Support-Team",
     "items": {
       "q1": {
-        "question": "Wie funktioniert Multifagro?",
-        "answer": "Füllen Sie einfach unser schnelles Formular mit Ihren Umzugsdetails aus. Sie erhalten innerhalb von Minuten ein detailliertes Angebot von Multifagro. Überprüfen Sie die Preise und buchen Sie direkt über unsere Plattform. So einfach ist das!"
+        "question": "Wie funktioniert Meronatic Technical Services?",
+        "answer": "Füllen Sie einfach unser schnelles Formular mit Ihren Umzugsdetails aus. Sie erhalten innerhalb von Minuten ein detailliertes Angebot von Meronatic Technical Services. Überprüfen Sie die Preise und buchen Sie direkt über unsere Plattform. So einfach ist das!"
       },
       "q2": {
-        "question": "Ist Multifagro versichert?",
-        "answer": "Ja! Multifagro ist vollständig lizenziert, versichert und unsere Teammitglieder sind überprüft. Wir halten strenge Qualitätsstandards für alle unsere Dienstleistungen ein."
+        "question": "Ist Meronatic Technical Services versichert?",
+        "answer": "Ja! Meronatic Technical Services ist vollständig lizenziert, versichert und unsere Teammitglieder sind überprüft. Wir halten strenge Qualitätsstandards für alle unsere Dienstleistungen ein."
       },
       "q3": {
         "question": "Wie viel kostet ein Umzug?",
@@ -191,11 +191,11 @@
       },
       "q4": {
         "question": "Kann ich Hilfe beim Verpacken bekommen?",
-        "answer": "Absolut! Multifagro bietet professionelle Verpackungsdienstleistungen an. Sie können Verpackung, Auspackung und Verpackungsmaterialien hinzufügen, wenn Sie Ihr Angebot anfordern."
+        "answer": "Absolut! Meronatic Technical Services bietet professionelle Verpackungsdienstleistungen an. Sie können Verpackung, Auspackung und Verpackungsmaterialien hinzufügen, wenn Sie Ihr Angebot anfordern."
       },
       "q5": {
         "question": "Was ist, wenn etwas beschädigt wird?",
-        "answer": "Multifagro verfügt über eine umfassende Versicherung. Im seltenen Fall einer Beschädigung sind Sie vollständig abgedeckt. Kontaktieren Sie uns einfach und wir helfen Ihnen bei der Abwicklung."
+        "answer": "Meronatic Technical Services verfügt über eine umfassende Versicherung. Im seltenen Fall einer Beschädigung sind Sie vollständig abgedeckt. Kontaktieren Sie uns einfach und wir helfen Ihnen bei der Abwicklung."
       },
       "q6": {
         "question": "Wie weit im Voraus sollte ich buchen?",
@@ -218,13 +218,13 @@
       "testimonial1": {
         "name": "Klaus Huber",
         "city": "Zürich",
-        "text": "Der Umzug mit Multifagro war nahtlos. Das Team war professionell, pünktlich und hat alles mit Sorgfalt behandelt. Sehr empfehlenswert!",
+        "text": "Der Umzug mit Meronatic Technical Services war nahtlos. Das Team war professionell, pünktlich und hat alles mit Sorgfalt behandelt. Sehr empfehlenswert!",
         "date": "vor 2 Wochen"
       },
       "testimonial2": {
         "name": "Séverine Moreau",
         "city": "Genf",
-        "text": "Ich hatte Angst vor dem Umzug, aber Multifagro hat es so einfach gemacht! Habe sofort ein Angebot erhalten und der Service war perfekt für mein Budget.",
+        "text": "Ich hatte Angst vor dem Umzug, aber Meronatic Technical Services hat es so einfach gemacht! Habe sofort ein Angebot erhalten und der Service war perfekt für mein Budget.",
         "date": "vor 1 Monat"
       },
       "testimonial3": {
@@ -236,7 +236,7 @@
       "testimonial4": {
         "name": "Dr. Anja Keller",
         "city": "Basel",
-        "text": "Professionell, zuverlässig und erschwinglich. Das Kundensupport-Team war immer verfügbar, um meine Fragen zu beantworten. Vielen Dank Multifagro!",
+        "text": "Professionell, zuverlässig und erschwinglich. Das Kundensupport-Team war immer verfügbar, um meine Fragen zu beantworten. Vielen Dank Meronatic Technical Services!",
         "date": "vor 2 Monaten"
       }
     },
@@ -248,7 +248,7 @@
   },
   "finalCTA": {
     "title": "Bereit für Ihren Umzug?",
-    "subtitle": "Schließen Sie sich Tausenden von zufriedenen Kunden an, die Multifagro für ihre Umzugsbedürfnisse gewählt haben",
+    "subtitle": "Schließen Sie sich Tausenden von zufriedenen Kunden an, die Meronatic Technical Services für ihre Umzugsbedürfnisse gewählt haben",
     "benefits": [
       "Angebot erhalten",
       "Buchen Sie in Minuten",
@@ -329,7 +329,7 @@
       }
     },
     "whyChoose": {
-      "title": "Warum Multifagro wählen?",
+      "title": "Warum Meronatic Technical Services wählen?",
       "subtitle": "Wir sind bestrebt, Ihren Umzug so reibungslos und stressfrei wie möglich zu gestalten",
       "items": {
         "licensed": {
@@ -472,8 +472,8 @@
     },
     "story": {
       "title": "Unsere Geschichte",
-      "paragraph1": "Multifagro wurde aus einer einfachen Beobachtung geboren: Umzüge sollten nicht stressig sein. Nachdem unsere Gründer die Herausforderungen der Umzugskoordination aus erster Hand erlebt hatten, erkannten sie, dass es einen besseren Weg geben musste.",
-      "paragraph2": "Wir haben Multifagro als vertrauenswürdigen Service aufgebaut, der Transparenz, Zuverlässigkeit und Seelenfrieden in jeden Umzug bringt. Durch hohe Standards und die Bereitstellung sofortiger Angebote haben wir Tausenden von Familien und Unternehmen geholfen, mit Vertrauen umzuziehen.",
+      "paragraph1": "Meronatic Technical Services wurde aus einer einfachen Beobachtung geboren: Umzüge sollten nicht stressig sein. Nachdem unsere Gründer die Herausforderungen der Umzugskoordination aus erster Hand erlebt hatten, erkannten sie, dass es einen besseren Weg geben musste.",
+      "paragraph2": "Wir haben Meronatic Technical Services als vertrauenswürdigen Service aufgebaut, der Transparenz, Zuverlässigkeit und Seelenfrieden in jeden Umzug bringt. Durch hohe Standards und die Bereitstellung sofortiger Angebote haben wir Tausenden von Familien und Unternehmen geholfen, mit Vertrauen umzuziehen.",
       "paragraph3": "Heute sind wir stolz darauf, der führende Umzugsdienstleister der Schweiz zu sein, der professionelle Umzugsdienstleistungen im ganzen Land anbietet. Aber wir fangen gerade erst an."
     },
     "mission": {
@@ -521,7 +521,7 @@
     },
     "cta": {
       "title": "Bereit, den Unterschied zu erleben?",
-      "subtitle": "Schließen Sie sich Tausenden zufriedener Kunden an, die Multifagro für ihren Umzug gewählt haben",
+      "subtitle": "Schließen Sie sich Tausenden zufriedener Kunden an, die Meronatic Technical Services für ihren Umzug gewählt haben",
       "button": "Heute loslegen"
     }
   },
@@ -611,7 +611,7 @@
       "namePlaceholder": "Max Mustermann",
       "emailPlaceholder": "max@beispiel.com",
       "phonePlaceholder": "078 XXX XX XX",
-      "privacyNotice": "Durch das Absenden dieses Formulars stimmen Sie zu, Angebote von Multifagro zu erhalten. Ihre Informationen sind sicher und werden nicht an Dritte weitergegeben."
+      "privacyNotice": "Durch das Absenden dieses Formulars stimmen Sie zu, Angebote von Meronatic Technical Services zu erhalten. Ihre Informationen sind sicher und werden nicht an Dritte weitergegeben."
     },
     "validation": {
       "movingFromRequired": "Umzug von ist erforderlich",

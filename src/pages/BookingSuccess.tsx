@@ -121,9 +121,9 @@ const BookingSuccess = () => {
                 <Phone className="h-4 w-4 mr-2" />
                 <span className="font-medium">079 900 01 92</span>
               </a>
-              <a href="mailto:multifagroumzug@gmail.com" className="flex items-center text-primary hover:text-primary-hover transition-colors">
+              <a href="mailto:info@meronatic.ch" className="flex items-center text-primary hover:text-primary-hover transition-colors">
                 <Mail className="h-4 w-4 mr-2" />
-                <span className="font-medium">multifagroumzug@gmail.com</span>
+                <span className="font-medium">info@meronatic.ch</span>
               </a>
             </div>
           </div>

@@ -41,7 +41,7 @@
       },
       "step2": {
         "title": "Obtenir un devis",
-        "description": "Recevez votre devis de Multifagro avec des prix transparents et des détails de service."
+        "description": "Recevez votre devis de Meronatic Technical Services avec des prix transparents et des détails de service."
       },
       "step3": {
         "title": "Réservez et détendez-vous",
@@ -92,7 +92,7 @@
     }
   },
   "valueProps": {
-    "title": "Pourquoi choisir Multifagro",
+    "title": "Pourquoi choisir Meronatic Technical Services",
     "subtitle": "Nous rendons le déménagement simple, sûr et sans stress",
     "items": {
       "insured": {
@@ -178,12 +178,12 @@
     "contactSupport": "Contactez notre équipe de support",
     "items": {
       "q1": {
-        "question": "Comment fonctionne Multifagro ?",
-        "answer": "Remplissez simplement notre formulaire rapide avec les détails de votre déménagement. Vous recevrez un devis détaillé de Multifagro en quelques minutes. Examinez les prix et réservez directement via notre plateforme. C'est aussi simple que ça !"
+        "question": "Comment fonctionne Meronatic Technical Services ?",
+        "answer": "Remplissez simplement notre formulaire rapide avec les détails de votre déménagement. Vous recevrez un devis détaillé de Meronatic Technical Services en quelques minutes. Examinez les prix et réservez directement via notre plateforme. C'est aussi simple que ça !"
       },
       "q2": {
-        "question": "Multifagro est-il assuré ?",
-        "answer": "Oui ! Multifagro est entièrement autorisé, assuré et nos membres de l'équipe sont vérifiés. Nous maintenons des normes de qualité strictes pour tous nos services."
+        "question": "Meronatic Technical Services est-il assuré ?",
+        "answer": "Oui ! Meronatic Technical Services est entièrement autorisé, assuré et nos membres de l'équipe sont vérifiés. Nous maintenons des normes de qualité strictes pour tous nos services."
       },
       "q3": {
         "question": "Combien coûte un déménagement ?",
@@ -191,11 +191,11 @@
       },
       "q4": {
         "question": "Puis-je obtenir de l'aide pour l'emballage ?",
-        "answer": "Absolument ! Multifagro offre des services d'emballage professionnels. Vous pouvez ajouter l'emballage, le déballage et les matériaux d'emballage lors de la demande de devis."
+        "answer": "Absolument ! Meronatic Technical Services offre des services d'emballage professionnels. Vous pouvez ajouter l'emballage, le déballage et les matériaux d'emballage lors de la demande de devis."
       },
       "q5": {
         "question": "Et si quelque chose est endommagé ?",
-        "answer": "Multifagro a une assurance complète. En cas de dommage rare, vous êtes entièrement couvert. Contactez-nous simplement et nous vous aiderons à faciliter le processus."
+        "answer": "Meronatic Technical Services a une assurance complète. En cas de dommage rare, vous êtes entièrement couvert. Contactez-nous simplement et nous vous aiderons à faciliter le processus."
       },
       "q6": {
         "question": "Combien de temps à l'avance dois-je réserver ?",
@@ -218,13 +218,13 @@
       "testimonial1": {
         "name": "Klaus Huber",
         "city": "Zurich",
-        "text": "Déménager avec Multifagro a été sans accroc. L'équipe était professionnelle, ponctuelle et a tout géré avec soin. Fortement recommandé !",
+        "text": "Déménager avec Meronatic Technical Services a été sans accroc. L'équipe était professionnelle, ponctuelle et a tout géré avec soin. Fortement recommandé !",
         "date": "il y a 2 semaines"
       },
       "testimonial2": {
         "name": "Séverine Moreau",
         "city": "Genève",
-        "text": "Je redoutais le déménagement, mais Multifagro l'a rendu si facile ! J'ai reçu un devis instantanément et le service était parfait pour mon budget.",
+        "text": "Je redoutais le déménagement, mais Meronatic Technical Services l'a rendu si facile ! J'ai reçu un devis instantanément et le service était parfait pour mon budget.",
         "date": "il y a 1 mois"
       },
       "testimonial3": {
@@ -236,7 +236,7 @@
       "testimonial4": {
         "name": "Dr. Anja Keller",
         "city": "Bâle",
-        "text": "Professionnel, fiable et abordable. L'équipe de support client était toujours disponible pour répondre à mes questions. Merci Multifagro !",
+        "text": "Professionnel, fiable et abordable. L'équipe de support client était toujours disponible pour répondre à mes questions. Merci Meronatic Technical Services !",
         "date": "il y a 2 mois"
       }
     },
@@ -248,7 +248,7 @@
   },
   "finalCTA": {
     "title": "Prêt à déménager ?",
-    "subtitle": "Rejoignez des milliers de clients satisfaits qui ont choisi Multifagro pour leurs besoins de déménagement",
+    "subtitle": "Rejoignez des milliers de clients satisfaits qui ont choisi Meronatic Technical Services pour leurs besoins de déménagement",
     "benefits": [
       "Obtenir une offre",
       "Réservez en quelques minutes",
@@ -329,7 +329,7 @@
       }
     },
     "whyChoose": {
-      "title": "Pourquoi choisir Multifagro",
+      "title": "Pourquoi choisir Meronatic Technical Services",
       "subtitle": "Nous nous engageons à rendre votre déménagement aussi fluide et sans stress que possible",
       "items": {
         "licensed": {
@@ -472,8 +472,8 @@
     },
     "story": {
       "title": "Notre histoire",
-      "paragraph1": "Multifagro est né d'une simple observation : le déménagement ne devrait pas être stressant. Après avoir vécu les défis de la coordination des déménagements de première main, nos fondateurs ont réalisé qu'il devait y avoir une meilleure façon.",
-      "paragraph2": "Nous avons construit Multifagro pour être le service de confiance qui apporte transparence, fiabilité et tranquillité d'esprit à chaque déménagement. En maintenant des normes élevées et en fournissant des devis instantanés, nous avons aidé des milliers de familles et d'entreprises à déménager en toute confiance.",
+      "paragraph1": "Meronatic Technical Services est né d'une simple observation : le déménagement ne devrait pas être stressant. Après avoir vécu les défis de la coordination des déménagements de première main, nos fondateurs ont réalisé qu'il devait y avoir une meilleure façon.",
+      "paragraph2": "Nous avons construit Meronatic Technical Services pour être le service de confiance qui apporte transparence, fiabilité et tranquillité d'esprit à chaque déménagement. En maintenant des normes élevées et en fournissant des devis instantanés, nous avons aidé des milliers de familles et d'entreprises à déménager en toute confiance.",
       "paragraph3": "Aujourd'hui, nous sommes fiers d'être le principal fournisseur de services de déménagement en Suisse, offrant des services de déménagement professionnels dans tout le pays. Mais nous ne faisons que commencer."
     },
     "mission": {
@@ -521,7 +521,7 @@
     },
     "cta": {
       "title": "Prêt à découvrir la différence ?",
-      "subtitle": "Rejoignez des milliers de clients satisfaits qui ont choisi Multifagro pour leur relocalisation",
+      "subtitle": "Rejoignez des milliers de clients satisfaits qui ont choisi Meronatic Technical Services pour leur relocalisation",
       "button": "Commencer aujourd'hui"
     }
   },
@@ -611,7 +611,7 @@
       "namePlaceholder": "Jean Dupont",
       "emailPlaceholder": "jean@exemple.com",
       "phonePlaceholder": "078 XXX XX XX",
-      "privacyNotice": "En soumettant ce formulaire, vous acceptez de recevoir des devis de Multifagro. Vos informations sont sécurisées et ne seront pas partagées avec des tiers."
+      "privacyNotice": "En soumettant ce formulaire, vous acceptez de recevoir des devis de Meronatic Technical Services. Vos informations sont sécurisées et ne seront pas partagées avec des tiers."
     },
     "validation": {
       "movingFromRequired": "Déménager de est requis",

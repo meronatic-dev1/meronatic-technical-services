@@ -15,7 +15,7 @@ const Footer = () => {
             <div className="flex items-center">
               <img
                 src="/logo.png"
-                alt="Multifagro Logo"
+                alt="Meronatic Technical Services Logo"
                 className="h-14 w-auto"
               />
             </div>
@@ -107,8 +107,8 @@ const Footer = () => {
               <li className="flex items-start space-x-3">
                 <Mail className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                 <div>
-                  <a href="mailto:multifagroumzug@gmail.com" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                    multifagroumzug@gmail.com
+                  <a href="mailto:info@meronatic.com" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    info@meronatic.com
                   </a>
                 </div>
               </li>
@@ -128,7 +128,7 @@ const Footer = () => {
         <div className="pt-8 border-t border-border">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-sm text-muted-foreground text-center md:text-left">
-              © {currentYear} Multifagro. {t("footer.allRightsReserved")}.
+              © {currentYear} Meronatic Technical Services. {t("footer.allRightsReserved")}.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/legal/terms" className="text-sm text-muted-foreground hover:text-primary transition-colors">

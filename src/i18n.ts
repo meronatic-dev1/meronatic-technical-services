@@ -18,7 +18,7 @@ i18n
 			fr: { translation: frTranslations },
 			it: { translation: itTranslations },
 		},
-		lng: 'de',
+		lng: 'en',
 		fallbackLng: 'en',
 		debug: false,
 		interpolation: {

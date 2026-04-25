@@ -89,8 +89,8 @@ const Contact = () => {
     {
       icon: Mail,
       title: t("contact.email"),
-      detail: "multifagroumzug@gmail.com",
-      link: "mailto:multifagroumzug@gmail.com",
+      detail: "info@meronatic.ch",
+      link: "mailto:info@meronatic.ch",
     },
     {
       icon: MapPin,
