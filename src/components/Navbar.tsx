@@ -59,11 +59,7 @@ const Navbar = () => {
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center">
-            <img
-              src="/logo.png"
-              alt="Movu Logo"
-              className="h-14 w-auto"
-            />
+            <span className="text-2xl font-bold text-primary tracking-tight">MTS</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -95,9 +91,9 @@ const Navbar = () => {
 
           {/* CTA Buttons */}
           <div className="hidden md:flex md:items-center md:space-x-3">
-            <a href="tel:0799000192" className="flex items-center space-x-2 text-muted-foreground hover:text-primary transition-colors">
+            <a href="tel:+971563921344" className="flex items-center space-x-2 text-muted-foreground hover:text-primary transition-colors">
               <Phone className="h-4 w-4" />
-              <span className="text-sm font-medium">079 900 01 92</span>
+              <span className="text-sm font-medium">+971 56 392 1344</span>
             </a>
             <LanguageSwitcher />
             <Button asChild variant="hero" size="default">
@@ -143,9 +139,9 @@ const Navbar = () => {
               )
             ))}
             <div className="pt-4 space-y-3">
-              <a href="tel:0799000192" className="flex items-center space-x-2 px-4 py-2 text-muted-foreground">
+              <a href="tel:+971563921344" className="flex items-center space-x-2 px-4 py-2 text-muted-foreground">
                 <Phone className="h-4 w-4" />
-                <span className="text-sm font-medium">079 900 01 92</span>
+                <span className="text-sm font-medium">+971 56 392 1344</span>
               </a>
               <div className="px-4 space-y-2">
                 <div className="flex justify-center">

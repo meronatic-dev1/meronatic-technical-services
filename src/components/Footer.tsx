@@ -13,11 +13,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center">
-              <img
-                src="/logo.png"
-                alt="Meronatic Technical Services Logo"
-                className="h-14 w-auto"
-              />
+              <span className="text-xl font-bold text-primary tracking-tight">Meronatic Technical Services</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
               {t("footer.description")}
@@ -99,8 +95,8 @@ const Footer = () => {
               <li className="flex items-start space-x-3">
                 <Phone className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                 <div>
-                  <a href="tel:0799000192" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                    079 900 01 92
+                  <a href="tel:+971563921344" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    +971 56 392 1344
                   </a>
                 </div>
               </li>

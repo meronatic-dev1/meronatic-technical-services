@@ -157,13 +157,13 @@ const Terms = () => {
 									</ul>
 								</div>
 
-								{/* Furniture Lift */}
+								{/* Emergency Service */}
 								<div className="mb-8">
 									<h2 className="text-2xl font-heading font-semibold text-foreground mb-4">
-										{t("terms.furnitureLift.title")}
+										{t("terms.emergencyService.title")}
 									</h2>
 									<p className="text-muted-foreground">
-										{t("terms.furnitureLift.description")}
+										{t("terms.emergencyService.description")}
 									</p>
 								</div>
 

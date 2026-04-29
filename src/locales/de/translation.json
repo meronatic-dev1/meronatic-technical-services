@@ -8,40 +8,40 @@
     "getFreeQuotes": "Kostenlose Angebote"
   },
   "hero": {
-    "title": "Umziehen mit",
-    "titleHighlight": "Vertrauen",
-    "subtitle": "Erhalten Sie sofortige Angebote. Überprüfen Sie unsere Preise, lesen Sie Bewertungen und buchen Sie Ihren Umzug in Minuten.",
+    "title": "Hauswartung mit",
+    "titleHighlight": "MTS",
+    "subtitle": "Professionelle Hauswartungsdienste in Dubai. Erhalten Sie in wenigen Minuten sofortige Angebote für Klimaanlagenreparatur, Sanitär, Elektro und mehr.",
     "trustBadges": {
       "fullyInsured": "Vollständig zuverlässig",
       "verifiedPartners": "Professionelles Team",
-      "movesPerMonth": "500+ Umzüge/Monat"
+      "movesPerMonth": "1000+ Aufgaben/Monat"
     },
     "form": {
-      "title": "Kostenloses Angebot erhalten",
-      "movingFrom": "Umzug von",
-      "movingTo": "Umzug nach",
-      "fromPlaceholder": "z.B. Zürich",
-      "toPlaceholder": "z.B. Genf",
+      "title": "Holen Sie sich Ihr kostenloses Angebot",
+      "movingFrom": "Standort",
+      "movingTo": "Benötigter Service",
+      "fromPlaceholder": "z.B. Dubai Marina",
+      "toPlaceholder": "z.B. Klimaanlagenwartung",
       "compareOffers": "Angebot erhalten",
-      "disclaimer": "Kostenlose Angebote • Keine Verpflichtung • Sofortiger Vergleich"
+      "disclaimer": "Kostenlose Angebote • Unverbindlich • Expertenteam"
     },
     "stats": {
       "satisfaction": "Zufriedenheit",
       "support": "Support",
-      "moves": "Umzüge"
+      "moves": "Dienstleistungen"
     }
   },
   "howItWorks": {
     "title": "So funktioniert's",
-    "subtitle": "Ihren Umzug zu buchen ist einfach und stressfrei",
+    "subtitle": "Die Buchung Ihres Services ist einfach und stressfrei",
     "steps": {
       "step1": {
-        "title": "Umzug anfordern",
-        "description": "Füllen Sie ein einfaches Formular mit Ihren Umzugsdetails aus. Dauert weniger als 2 Minuten."
+        "title": "Wählen Sie den Service",
+        "description": "Stöbern Sie in der Liste unserer hochwertigen Hauswartungsangebote und wählen Sie den gewünschten Service aus."
       },
       "step2": {
         "title": "Angebot erhalten",
-        "description": "Erhalten Sie Ihr Angebot von Meronatic Technical Services mit transparenten Preisen und Dienstleistungsdetails."
+        "description": "Erhalten Sie Ihr Angebot von Meronatic Technical Services mit transparenten Preisen und Details."
       },
       "step3": {
         "title": "Buchen & Entspannen",
@@ -51,43 +51,63 @@
   },
   "services": {
     "title": "Unsere Dienstleistungen",
-    "subtitle": "Umfassende Umzugslösungen, die auf Ihre Bedürfnisse zugeschnitten sind",
+    "subtitle": "Professionelle Hauswartungslösungen in Dubai",
     "viewAll": "Alle Dienstleistungen anzeigen",
     "items": {
-      "homeMoving": {
-        "title": "Wohnungsumzug",
-        "description": "Komplette Umzugsdienstleistungen für Wohnungen mit sorgfältiger Behandlung Ihrer Habseligkeiten.",
-        "features": ["Packhilfe", "Möbelmontage", "Sicherer Transport", "Kostenlose Miete von Umzugskartons", "Lieferung und Abholung von Verpackungsmaterialien"]
+      "waterTank": {
+        "title": "Wassertankreinigung",
+        "description": "Sorgen Sie für sauberes und sicheres Wasser mit unserem gründlichen Desinfektions- und Reinigungsprozess.",
+        "features": [
+          "Vollständige Entleerung",
+          "Wandschrubben",
+          "UV-Desinfektion",
+          "Prüfung der Wasserqualität",
+          "Dubai Municipality zertifiziert"
+        ]
       },
-      "officeMoving": {
-        "title": "Büroumzug",
-        "description": "Minimieren Sie Ausfallzeiten mit unseren effizienten Firmenumzugsdienstleistungen.",
-        "features": ["Umzüge außerhalb der Geschäftszeiten"]
+      "acMaintenance": {
+        "title": "Klimaanlagenwartung",
+        "description": "Halten Sie Ihr Zuhause kühl mit unseren fachmännischen Reparatur- und Wartungsdiensten für Klimaanlagen.",
+        "features": [
+          "Filterreinigung",
+          "Gasnachfüllung",
+          "Kompressorprüfung",
+          "Lecksuche",
+          "Notdienst verfügbar"
+        ]
       },
-      "packing": {
-        "title": "Verpackungsservice",
-        "description": "Professionelle Verpackung mit hochwertigen Materialien zum Schutz Ihrer Gegenstände.",
-        "features": ["Hochwertige Materialien", "Erfahrene Packer", "Beschriftungssystem"]
+      "plumbing": {
+        "title": "Sanitärdienste",
+        "description": "Von Lecks bis hin zu neuen Installationen – unsere Klempner kümmern sich um alles.",
+        "features": [
+          "Leckreparatur",
+          "Abflussreinigung",
+          "Hahnaustausch",
+          "Pumpenwartung",
+          "24/7 Notdienst"
+        ]
       },
-      "assembly": {
-        "title": "Möbelmontage",
-        "description": "Fachmännische Montage und Demontage von Möbeln und Geräten.",
-        "features": ["Alle Möbeltypen", "Werkzeug bereitgestellt", "Schneller Service"]
+      "electrical": {
+        "title": "Elektroarbeiten",
+        "description": "Sichere und zuverlässige elektrische Lösungen für Ihr Zuhause oder Büro.",
+        "features": [
+          "Fehlersuche",
+          "Sicherungskasten-Upgrade",
+          "Installation von Beleuchtung",
+          "Neuverkabelung",
+          "Sicherheitsinspektionen"
+        ]
       },
-      "cleaning": {
-        "title": "Reinigung nach Umzug",
-        "description": "Hinterlassen Sie Ihre alte Wohnung makellos mit unserem gründlichen Reinigungsservice.",
-        "features": ["Tiefenreinigung", "Umweltfreundliche Produkte", "Auszugsfähig", "Akzeptanz garantiert"]
-      },
-      "constructionCleaning": {
-        "title": "Baureinigung",
-        "description": "Professionelle Reinigungsdienstleistungen für Baustellen und Renovierungsprojekte.",
-        "features": ["Nachbaureinigung", "Schuttentfernung", "Tiefenreinigung", "Bereit für Endabnahme"]
-      },
-      "clearanceDisposal": {
-        "title": "Räumung und Entsorgung",
-        "description": "Komplette Räumungs- und Entsorgungsdienstleistungen für unerwünschte Artikel und Möbel.",
-        "features": ["Artikelentfernung", "Umweltfreundliche Entsorgung", "Recycling-Optionen", "Komplette Räumung"]
+      "handyman": {
+        "title": "Handwerker-Dienste",
+        "description": "Professionelle Hilfe bei Montage, Reparaturen und allgemeinen Wartungsarbeiten.",
+        "features": [
+          "Möbelmontage",
+          "TV-Wandhalterung",
+          "Bilder aufhängen",
+          "Kleine Reparaturen",
+          "Bohrarbeiten"
+        ]
       }
     }
   },
@@ -114,7 +134,7 @@
     }
   },
   "footer": {
-    "description": "Professionelle Umzugs- und Verpackungsdienstleistungen mit transparenten Preisen in der gesamten Schweiz.",
+    "description": "Professionelle Umzugs- und Verpackungsdienstleistungen mit transparenten Preisen in der gesamten Dubai.",
     "services": "Dienstleistungen",
     "company": "Unternehmen",
     "contactUs": "Kontaktieren Sie uns",
@@ -143,7 +163,7 @@
     "phone": "Telefon",
     "email": "E-Mail",
     "locations": "Standorte",
-    "locationsText": "Hohenstieglen 2, 8152 Opfikon ZH",
+    "locationsText": "Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, U.A.E.",
     "businessHours": "Geschäftszeiten",
     "mondayFriday": "Montag - Freitag",
     "saturdaySunday": "Samstag - Sonntag",
@@ -179,65 +199,47 @@
     "items": {
       "q1": {
         "question": "Wie funktioniert Meronatic Technical Services?",
-        "answer": "Füllen Sie einfach unser schnelles Formular mit Ihren Umzugsdetails aus. Sie erhalten innerhalb von Minuten ein detailliertes Angebot von Meronatic Technical Services. Überprüfen Sie die Preise und buchen Sie direkt über unsere Plattform. So einfach ist das!"
+        "answer": "Wählen Sie einfach den benötigten Service aus und fordern Sie ein Angebot an. Sie erhalten innerhalb von Minuten ein detailliertes Angebot. Sobald Sie zufrieden sind, bestätigen Sie die Buchung und unser Expertenteam kommt zum vereinbarten Termin zu Ihnen."
       },
       "q2": {
-        "question": "Ist Meronatic Technical Services versichert?",
-        "answer": "Ja! Meronatic Technical Services ist vollständig lizenziert, versichert und unsere Teammitglieder sind überprüft. Wir halten strenge Qualitätsstandards für alle unsere Dienstleistungen ein."
+        "question": "Ist MTS lizenziert und versichert?",
+        "answer": "Ja! Meronatic Technical Services ist in Dubai vollständig lizenziert und versichert. Unser Team besteht aus erfahrenen Fachleuten, die strengen Qualitäts- und Sicherheitsstandards entsprechen."
       },
       "q3": {
-        "question": "Wie viel kostet ein Umzug?",
-        "answer": "Die Umzugskosten variieren je nach Entfernung, Volumen und benötigten Dienstleistungen. Wir bieten transparente Preise im Voraus, sodass Sie genau wissen, was Sie zahlen werden. Die meisten lokalen Umzüge liegen zwischen CHF 300-1.000."
+        "question": "Wie viel kosten Ihre Dienstleistungen?",
+        "answer": "Die Kosten hängen von der Art der Dienstleistung und dem Umfang der Arbeiten ab. Wir bieten transparente Preise ohne versteckte Gebühren. Standard-Einsätze beginnen ab AED 180."
       },
       "q4": {
-        "question": "Kann ich Hilfe beim Verpacken bekommen?",
-        "answer": "Absolut! Meronatic Technical Services bietet professionelle Verpackungsdienstleistungen an. Sie können Verpackung, Auspackung und Verpackungsmaterialien hinzufügen, wenn Sie Ihr Angebot anfordern."
+        "question": "Bieten Sie Notdienste an?",
+        "answer": "Absolut! Wir bieten Notdienste für Sanitär-, Elektro- und Klimaanlagenprobleme in ganz Dubai an. Kontaktieren Sie uns direkt für dringende Anfragen."
       },
       "q5": {
-        "question": "Was ist, wenn etwas beschädigt wird?",
-        "answer": "Meronatic Technical Services verfügt über eine umfassende Versicherung. Im seltenen Fall einer Beschädigung sind Sie vollständig abgedeckt. Kontaktieren Sie uns einfach und wir helfen Ihnen bei der Abwicklung."
-      },
-      "q6": {
-        "question": "Wie weit im Voraus sollte ich buchen?",
-        "answer": "Wir empfehlen, 2-4 Wochen im Voraus zu buchen, insbesondere während der Hauptumzugssaison (Sommermonate). Wir können jedoch oft auch Last-Minute-Umzüge innerhalb von 48 Stunden durchführen."
-      },
-      "q7": {
-        "question": "Bedienen Sie mein Gebiet?",
-        "answer": "Wir bedienen derzeit alle großen Städte in der Schweiz, einschließlich Zürich, Genf, Basel, Bern, Lausanne und Luzern. Geben Sie Ihre Postleitzahlen ein, um zu prüfen, ob wir Ihr Gebiet bedienen."
-      },
-      "q8": {
-        "question": "Kann ich meinen Umzug umbuchen?",
-        "answer": "Ja, wir erlauben eine Umbuchung mit angemessener Vorankündigung (normalerweise 48-72 Stunden). Überprüfen Sie unsere Allgemeinen Geschäftsbedingungen für detaillierte Stornierungsrichtlinien."
+        "question": "Garantieren Sie für Ihre Arbeit?",
+        "answer": "Ja, wir stehen hinter der Qualität unserer Arbeit. Wir bieten eine Garantie auf unsere Dienstleistungen und die von uns bereitgestellten Teile. Ihre Zufriedenheit ist unsere Priorität."
       }
     }
   },
   "testimonials": {
     "title": "Was unsere Kunden sagen",
-    "subtitle": "Schließen Sie sich Tausenden von zufriedenen Kunden an, die uns mit ihrem Umzug vertraut haben",
+    "subtitle": "Schließen Sie sich Tausenden zufriedener Hausbesitzer in Dubai an",
     "items": {
       "testimonial1": {
-        "name": "Klaus Huber",
-        "city": "Zürich",
-        "text": "Der Umzug mit Meronatic Technical Services war nahtlos. Das Team war professionell, pünktlich und hat alles mit Sorgfalt behandelt. Sehr empfehlenswert!",
+        "name": "Ahmed Mansour",
+        "city": "Dubai Marina",
+        "text": "Der Klimaanlagenservice von MTS war hervorragend. Der Techniker kam pünktlich, war sehr professionell und hat das Problem schnell behoben. Sehr empfehlenswert!",
         "date": "vor 2 Wochen"
       },
       "testimonial2": {
-        "name": "Séverine Moreau",
-        "city": "Genf",
-        "text": "Ich hatte Angst vor dem Umzug, aber Meronatic Technical Services hat es so einfach gemacht! Habe sofort ein Angebot erhalten und der Service war perfekt für mein Budget.",
+        "name": "Sarah Miller",
+        "city": "Palm Jumeirah",
+        "text": "Ich habe die Wassertankreinigung gebucht und bin beeindruckt von der Gründlichkeit. Transparente Preise und toller Kundenservice.",
         "date": "vor 1 Monat"
       },
       "testimonial3": {
-        "name": "Giovanna Bianchi",
-        "city": "Zürich",
-        "text": "Ausgezeichneter Service von Anfang bis Ende. Das Verpackungsteam war sorgfältig und nichts wurde beschädigt. Beste Umzugserfahrung überhaupt.",
+        "name": "Rajesh Kumar",
+        "city": "JLT",
+        "text": "Schnelle Reaktion auf meinen Sanitär-Notfall. Der Klempner war kompetent und hat alles sauber hinterlassen. Werde MTS definitiv wieder nutzen.",
         "date": "vor 3 Wochen"
-      },
-      "testimonial4": {
-        "name": "Dr. Anja Keller",
-        "city": "Basel",
-        "text": "Professionell, zuverlässig und erschwinglich. Das Kundensupport-Team war immer verfügbar, um meine Fragen zu beantworten. Vielen Dank Meronatic Technical Services!",
-        "date": "vor 2 Monaten"
       }
     },
     "stats": {
@@ -395,21 +397,33 @@
       "sizes": {
         "studio": {
           "title": "Von 1 - 2,5 Zimmer",
-          "local": "CHF 300 - 450",
-          "distance": "CHF 520 - 700",
-          "features": ["1-2 Teammitglieder", "Kleiner Lkw", "3-4 Stunden"]
+          "local": "AED 300 - 450",
+          "distance": "AED 520 - 700",
+          "features": [
+            "1-2 Teammitglieder",
+            "Kleiner Lkw",
+            "3-4 Stunden"
+          ]
         },
         "twoBedroom": {
           "title": "Von 3 - 4,5 Zimmer",
-          "local": "CHF 450 - 700",
-          "distance": "CHF 880 - 1'200",
-          "features": ["2-3 Teammitglieder", "Mittlerer Lkw", "4-6 Stunden"]
+          "local": "AED 450 - 700",
+          "distance": "AED 880 - 1'200",
+          "features": [
+            "2-3 Teammitglieder",
+            "Mittlerer Lkw",
+            "4-6 Stunden"
+          ]
         },
         "threeFourBedroom": {
           "title": "5 Zimmer oder mehr",
-          "local": "CHF 700 - 1,100",
-          "distance": "CHF 1'540 - 2'000",
-          "features": ["3-4 Teammitglieder", "Großer Lkw", "6-8 Stunden"]
+          "local": "AED 700 - 1,100",
+          "distance": "AED 1'540 - 2'000",
+          "features": [
+            "3-4 Teammitglieder",
+            "Großer Lkw",
+            "6-8 Stunden"
+          ]
         }
       }
     },
@@ -423,18 +437,33 @@
       "sizes": {
         "studio": {
           "title": "Von 1 - 2,5 Zimmer",
-          "price": "CHF 660 - 990",
-          "features": ["Tiefenreinigung", "Fokus Küche und Badezimmer", "Umweltfreundliche Produkte", "Akzeptanz garantiert"]
+          "price": "AED 660 - 990",
+          "features": [
+            "Tiefenreinigung",
+            "Fokus Küche und Badezimmer",
+            "Umweltfreundliche Produkte",
+            "Akzeptanz garantiert"
+          ]
         },
         "twoBedroom": {
           "title": "Von 3 - 4,5 Zimmer",
-          "price": "CHF 1'210 - 1'800",
-          "features": ["Komplette Tiefenreinigung", "Alle Zimmer enthalten", "Fensterreinigung", "Auszugsfähig"]
+          "price": "AED 1'210 - 1'800",
+          "features": [
+            "Komplette Tiefenreinigung",
+            "Alle Zimmer enthalten",
+            "Fensterreinigung",
+            "Auszugsfähig"
+          ]
         },
         "threeFourBedroom": {
           "title": "5 Zimmer oder mehr",
-          "price": "CHF 2'240 - 2'800",
-          "features": ["Vollständige Immobilienreinigung", "Balkon/Terrasse Reinigung", "Bereit für Endabnahme", "Zufriedenheitsgarantie"]
+          "price": "AED 2'240 - 2'800",
+          "features": [
+            "Vollständige Immobilienreinigung",
+            "Balkon/Terrasse Reinigung",
+            "Bereit für Endabnahme",
+            "Zufriedenheitsgarantie"
+          ]
         }
       }
     },
@@ -447,10 +476,10 @@
         "cleaning": "Reinigung nach Umzug"
       },
       "prices": {
-        "packing": "CHF 120 - 240",
-        "unpacking": "CHF 120 - 240",
+        "packing": "AED 120 - 240",
+        "unpacking": "AED 120 - 240",
         "materials": "Kostenlos",
-        "cleaning": "CHF 100 - 240"
+        "cleaning": "AED 100 - 240"
       }
     },
     "cta": {
@@ -461,20 +490,20 @@
   },
   "aboutPage": {
     "hero": {
-      "title": "Umzüge einfach machen",
-      "subtitle": "Wir haben es uns zur Aufgabe gemacht, das Umzugserlebnis zu transformieren, indem wir vertrauenswürdige, professionelle Umzugsdienstleistungen in der gesamten Schweiz anbieten."
+      "title": "Hauswartung einfach gemacht",
+      "subtitle": "Wir haben es uns zur Aufgabe gemacht, die Instandhaltung Ihres Zuhauses zu transformieren, indem wir vertrauenswürdige, professionelle technische Dienstleistungen in ganz Dubai anbieten."
     },
     "stats": {
-      "successfulMoves": "Erfolgreiche Umzüge",
+      "successfulMoves": "Erfolgreiche Aufgaben",
       "verifiedPartners": "Professionelles Team",
       "satisfactionRate": "Zufriedenheitsrate",
-      "customerSupport": "Kundensupport"
+      "customerSupport": "24/7 Support"
     },
     "story": {
       "title": "Unsere Geschichte",
       "paragraph1": "Meronatic Technical Services wurde aus einer einfachen Beobachtung geboren: Umzüge sollten nicht stressig sein. Nachdem unsere Gründer die Herausforderungen der Umzugskoordination aus erster Hand erlebt hatten, erkannten sie, dass es einen besseren Weg geben musste.",
       "paragraph2": "Wir haben Meronatic Technical Services als vertrauenswürdigen Service aufgebaut, der Transparenz, Zuverlässigkeit und Seelenfrieden in jeden Umzug bringt. Durch hohe Standards und die Bereitstellung sofortiger Angebote haben wir Tausenden von Familien und Unternehmen geholfen, mit Vertrauen umzuziehen.",
-      "paragraph3": "Heute sind wir stolz darauf, der führende Umzugsdienstleister der Schweiz zu sein, der professionelle Umzugsdienstleistungen im ganzen Land anbietet. Aber wir fangen gerade erst an."
+      "paragraph3": "Heute sind wir stolz darauf, der führende Umzugsdienstleister der Dubai zu sein, der professionelle Umzugsdienstleistungen im ganzen Land anbietet. Aber wir fangen gerade erst an."
     },
     "mission": {
       "title": "Unsere Mission",
@@ -737,4 +766,3 @@
     "submit": "Absenden"
   }
 }
-

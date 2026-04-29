@@ -17,9 +17,9 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 217 33% 17%;
 
-    --primary: 238 100% 66%;
+    --primary: 206 99% 58%;
     --primary-foreground: 0 0% 100%;
-    --primary-hover: 238 100% 58%;
+    --primary-hover: 206 99% 50%;
 
     --secondary: 180 25% 98%;
     --secondary-foreground: 217 33% 17%;
@@ -27,7 +27,7 @@ All colors MUST be HSL.
     --muted: 180 25% 98%;
     --muted-foreground: 215 16% 47%;
 
-    --accent: 238 85% 72%;
+    --accent: 206 99% 72%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 4 76% 57%;
@@ -41,7 +41,7 @@ All colors MUST be HSL.
 
     --border: 214 32% 91%;
     --input: 214 32% 91%;
-    --ring: 238 100% 66%;
+    --ring: 206 99% 58%;
 
     --radius: 0.5rem;
 
@@ -76,9 +76,9 @@ All colors MUST be HSL.
     --popover: 217 33% 17%;
     --popover-foreground: 0 0% 100%;
 
-    --primary: 238 100% 70%;
+    --primary: 206 99% 65%;
     --primary-foreground: 0 0% 100%;
-    --primary-hover: 238 100% 62%;
+    --primary-hover: 206 99% 57%;
 
     --secondary: 217 33% 22%;
     --secondary-foreground: 0 0% 100%;
@@ -86,7 +86,7 @@ All colors MUST be HSL.
     --muted: 217 33% 22%;
     --muted-foreground: 215 16% 65%;
 
-    --accent: 238 85% 75%;
+    --accent: 206 99% 75%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 4 76% 57%;
@@ -100,7 +100,7 @@ All colors MUST be HSL.
 
     --border: 217 33% 25%;
     --input: 217 33% 25%;
-    --ring: 238 100% 70%;
+    --ring: 206 99% 65%;
 
     --shadow-soft: 0 2px 8px -2px hsl(0 0% 0% / 0.3);
     --shadow-medium: 0 4px 16px -4px hsl(0 0% 0% / 0.4);
@@ -121,8 +121,12 @@ All colors MUST be HSL.
     @apply bg-background text-foreground font-sans antialiased;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1 {
     @apply font-heading;
+  }
+
+  h2, h3, h4, h5, h6 {
+    @apply font-sans;
   }
 }
 

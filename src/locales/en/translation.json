@@ -8,36 +8,36 @@
     "getFreeQuotes": "Get Free Quotes"
   },
   "hero": {
-    "title": "Move with",
-    "titleHighlight": "Confidence",
-    "subtitle": "Get instant quotes. Check our prices, read reviews and book your moving in minutes.",
+    "title": "Home Maintenance with",
+    "titleHighlight": "MTS",
+    "subtitle": "Professional home maintenance services in Dubai. Get instant quotes for AC repair, plumbing, electrical, and more in minutes.",
     "trustBadges": {
       "fullyInsured": "Fully Reliable",
       "verifiedPartners": "Professional Team",
-      "movesPerMonth": "500+ Moves/Month"
+      "movesPerMonth": "1000+ Tasks/Month"
     },
     "form": {
       "title": "Get Your Free Quote",
-      "movingFrom": "Moving From",
-      "movingTo": "Moving To",
-      "fromPlaceholder": "e.g., Zurich",
-      "toPlaceholder": "e.g., Geneva",
+      "movingFrom": "Location",
+      "movingTo": "Service Needed",
+      "fromPlaceholder": "e.g., Dubai Marina",
+      "toPlaceholder": "e.g., AC Maintenance",
       "compareOffers": "Get Quote",
-      "disclaimer": "Free quotes • No commitment • Instant comparison"
+      "disclaimer": "Free quotes • No commitment • Expert team"
     },
     "stats": {
       "satisfaction": "Satisfaction",
       "support": "Support",
-      "moves": "Moves"
+      "moves": "Services"
     }
   },
   "howItWorks": {
     "title": "How It Works",
-    "subtitle": "Getting your move booked is simple and stress-free",
+    "subtitle": "Getting your service booked is simple and stress-free",
     "steps": {
       "step1": {
-        "title": "Request Your Move",
-        "description": "Fill out a simple form with your moving details. Takes less than 2 minutes."
+        "title": "Select the service",
+        "description": "Browse through the list of our quality home maintenance service offerings and choose the service you need."
       },
       "step2": {
         "title": "Get Quote",
@@ -51,49 +51,74 @@
   },
   "services": {
     "title": "Our Services",
-    "subtitle": "Comprehensive moving solutions tailored to your needs",
+    "subtitle": "Professional home maintenance solutions in Dubai",
     "viewAll": "View All Services",
     "items": {
-      "homeMoving": {
-        "title": "Home Moving",
-        "description": "Complete residential moving services with careful handling of your belongings.",
-        "features": ["Packing assistance", "Furniture disassembly", "Safe transport", "Free rental of moving boxes", "Delivery and collection of packaging materials"]
+      "waterTank": {
+        "title": "Water Tank Cleaning",
+        "description": "Ensure your water is clean and safe with our thorough disinfection and cleaning process.",
+        "features": [
+          "Draining and residue removal",
+          "Scrubbing and pressure washing",
+          "Thorough disinfection",
+          "Dubai Municipality standards"
+        ]
       },
-      "officeMoving": {
-        "title": "Office Moving",
-        "description": "Minimize downtime with our efficient corporate relocation services.",
-        "features": ["After-hours moving"]
+      "acMaintenance": {
+        "title": "AC Maintenance & Repair",
+        "description": "Expert technicians to clean, maintain, and repair your AC to prevent unnecessary faults.",
+        "features": [
+          "AC Installation",
+          "Rapid AC Repair",
+          "Preventative maintenance",
+          "Emergency call outs"
+        ]
       },
-      "packing": {
-        "title": "Packing Services",
-        "description": "Professional packing with quality materials to protect your items.",
-        "features": ["Quality materials", "Expert packers", "Labeling system"]
+      "plumbing": {
+        "title": "Plumbing Services",
+        "description": "Rapid support for all plumbing issues, from leaks to blocked drains and pump repairs.",
+        "features": [
+          "Leak detection and repair",
+          "Drain and WC unblocking",
+          "Pump maintenance",
+          "Fixture installation"
+        ]
       },
-      "assembly": {
-        "title": "Furniture Assembly",
-        "description": "Expert assembly and disassembly of furniture and equipment.",
-        "features": ["All furniture types", "Tool provided", "Quick service"]
+      "handyman": {
+        "title": "Handyman Service",
+        "description": "Experienced teams for minor home repairs, installations, and maintenance tasks.",
+        "features": [
+          "Hinges and handles repair",
+          "Shelves and mirror mounting",
+          "Minor tile repairs",
+          "Door and window fixes"
+        ]
+      },
+      "electrical": {
+        "title": "Electrical Services",
+        "description": "Safe and professional electrical maintenance and repair complying with strict standards.",
+        "features": [
+          "Light and socket repairs",
+          "Distribution board cleaning",
+          "Fault finding and repair",
+          "Power circuit balancing"
+        ]
       },
       "cleaning": {
-        "title": "Post-Move Cleaning",
-        "description": "Leave your old place spotless with our thorough cleaning service.",
-        "features": ["Deep cleaning", "Eco-friendly products", "Move-out ready", "Acceptance guaranteed"]
-      },
-      "constructionCleaning": {
-        "title": "Construction Cleaning",
-        "description": "Professional cleaning services for construction sites and renovation projects.",
-        "features": ["Post-construction cleanup", "Debris removal", "Deep cleaning", "Final inspection ready"]
-      },
-      "clearanceDisposal": {
-        "title": "Clearance and Disposal",
-        "description": "Complete clearance and disposal services for unwanted items and furniture.",
-        "features": ["Item removal", "Eco-friendly disposal", "Recycling options", "Complete clearance"]
+        "title": "Home Cleaning Services",
+        "description": "Comprehensive cleaning solutions from general housekeeping to deep cleaning and pool maintenance.",
+        "features": [
+          "General home cleaning",
+          "Pool and window cleaning",
+          "Deep cleaning for moves",
+          "ISO certified processes"
+        ]
       }
     }
   },
   "valueProps": {
     "title": "Why Choose Meronatic Technical Services",
-    "subtitle": "We make moving simple, safe, and stress-free",
+    "subtitle": "We make home maintenance simple, safe, and stress-free",
     "items": {
       "insured": {
         "title": "Fully Experienced",
@@ -114,15 +139,15 @@
     }
   },
   "footer": {
-    "description": "Professional moving and packing services with transparent pricing across Switzerland.",
+    "description": "Professional technical and home maintenance services with transparent pricing across Dubai.",
     "services": "Services",
     "company": "Company",
     "contactUs": "Contact Us",
     "allRightsReserved": "All rights reserved",
     "servicesLinks": {
-      "homeMoving": "Home Moving",
-      "officeRelocation": "Office Relocation",
-      "packingServices": "Packing Services"
+      "waterTank": "Water Tank Cleaning",
+      "acMaintenance": "AC Maintenance",
+      "plumbing": "Plumbing Services"
     },
     "companyLinks": {
       "aboutUs": "About Us",
@@ -143,7 +168,7 @@
     "phone": "Phone",
     "email": "Email",
     "locations": "Locations",
-    "locationsText": "Hohenstieglen 2, 8152 Opfikon ZH",
+    "locationsText": "Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, U.A.E.",
     "businessHours": "Business Hours",
     "mondayFriday": "Monday - Friday",
     "saturdaySunday": "Saturday - Sunday",
@@ -190,37 +215,37 @@
         "answer": "Moving costs vary based on distance, volume, and services needed. We provide transparent pricing upfront so you know exactly what you'll pay. Most local moves range from CHF 300-1,000."
       },
       "q4": {
-        "question": "Can I get help with packing?",
-        "answer": "Absolutely! Meronatic Technical Services offers professional packing services. You can add packing, unpacking, and packing materials when requesting your quote."
+        "question": "Can I get help with specific maintenance tasks?",
+        "answer": "Absolutely! Meronatic Technical Services offers a wide range of services. You can add AC maintenance, plumbing, electrical, and cleaning tasks when requesting your quote."
       },
       "q5": {
         "question": "What if something gets damaged?",
-        "answer": "Meronatic Technical Services carries comprehensive insurance. In the rare event of damage, you're fully covered. Simply contact us and we'll help facilitate the process."
+        "answer": "Meronatic Technical Services carries comprehensive insurance. In the rare event of damage during a service call, you're fully covered. Simply contact us and we'll help facilitate the process."
       },
       "q6": {
         "question": "How far in advance should I book?",
-        "answer": "We recommend booking 2-4 weeks in advance, especially during peak moving season (summer months). However, we can often accommodate last-minute moves within 48 hours."
+        "answer": "We recommend booking at least 48 hours in advance for routine maintenance. However, we can often accommodate emergency requests within a few hours depending on technician availability."
       },
       "q7": {
         "question": "Do you serve my area?",
-        "answer": "We currently serve all major cities in Switzerland including Zurich, Geneva, Basel, Bern, Lausanne, and Lucerne. Enter your postcodes to check if we serve your area."
+        "answer": "We currently serve all major areas in Dubai including Dubai Marina, Palm Jumeirah, Downtown Dubai, Jumeirah Lakes Towers, and Nad Al Sheba. Contact us to check if we serve your specific community."
       },
       "q8": {
-        "question": "Can I reschedule my move?",
-        "answer": "Yes, we allow rescheduling with adequate notice (usually 48-72 hours). Check our terms and conditions for detailed cancellation policies."
+        "question": "Can I reschedule my service?",
+        "answer": "Yes, we allow rescheduling with adequate notice (usually 24-48 hours). Check our terms and conditions for detailed cancellation policies."
       }
     }
   },
   "finalCTA": {
-    "title": "Ready to Make Your Move?",
-    "subtitle": "Join thousands of satisfied customers who chose Meronatic Technical Services for their relocation needs",
+    "title": "Ready for Professional Maintenance?",
+    "subtitle": "Join thousands of satisfied homeowners who trust MTS for their home maintenance in Dubai",
     "benefits": [
-      "Get offer",
-      "Book in minutes",
+      "Instant quote",
+      "Expert team",
       "Fully Reliable"
     ],
     "button": "Get Your Free Quotes Now",
-    "trustText": "No credit card required • Takes less than 2 minutes • 100% free"
+    "trustText": "No commitment • Takes less than 2 minutes • 100% free"
   },
   "testimonials": {
     "title": "What Our Customers Say",
@@ -259,72 +284,86 @@
   },
   "servicesPage": {
     "hero": {
-      "title": "Comprehensive Moving Services",
-      "subtitle": "From packing to unpacking — we handle every aspect of your move with professionalism and care.",
+      "title": "Professional Home Maintenance Services",
+      "subtitle": "From AC repair to deep cleaning — we handle every aspect of your home maintenance with professionalism and care.",
       "cta": "Get Free Quotes"
     },
     "services": {
-      "residential": {
-        "title": "Residential Moving",
-        "description": "Stress-free home relocation services with our experienced team who treat your belongings with care.",
+      "waterTank": {
+        "title": "Water Tank Cleaning",
+        "description": "Professional Water Tank Cleaning Service to ensure your water is clean and safe. Our expert team guarantees thorough cleaning and disinfection of your water tank.",
         "features": [
-          "Complete packing and unpacking",
-          "Furniture disassembly and assembly",
-          "Safe loading and transport",
-          "Flexible scheduling"
+          "Starting at AED 420.00",
+          "Draining tank and removing residue",
+          "Disinfecting, scrubbing and pressure-washing",
+          "Dubai Municipality standards compliance",
+          "Hundreds of tanks cleaned weekly"
         ]
       },
-      "office": {
-        "title": "Office Relocation",
-        "description": "Minimize downtime with our efficient corporate moving services designed for businesses of all sizes.",
+      "acMaintenance": {
+        "title": "AC Maintenance & Repair",
+        "description": "Leading air conditioning maintenance company in Dubai for best AC maintenance & AC repair services. We understand common problems like faulty sensors, blocked outlets, and noisy fittings.",
         "features": [
-          "After-hours and weekend moves",
-          "Minimal business disruption",
-          "Dedicated move coordinator"
+          "Starting from AED 180.00",
+          "AC Installation and Rapid Repair",
+          "Preventative maintenance and cleaning",
+          "Fan coil and air handling units",
+          "Faulty starter motor and relays repair"
         ]
       },
-      "packing": {
-        "title": "Packing Services",
-        "description": "Professional packing with quality materials to ensure your items arrive safely at your new location.",
+      "plumbing": {
+        "title": "Plumbing Services",
+        "description": "Leading plumbing company for the best emergency plumbing services in Dubai. We handle blocked drains, leaking pipes, and water pump repairs with 24/7 support.",
         "features": [
-          "High-quality packing materials",
-          "Expert packing techniques",
-          "Systematic labeling system",
-          "Fragile item protection",
-          "Unpacking services available"
+          "Starting from AED 180.00",
+          "Blocked WC, drains, showers, sinks",
+          "Leaking water in ceiling, walls and floors",
+          "Corroded or faulty flexible hoses",
+          "Water pump repair & maintenance"
+        ]
+      },
+      "handyman": {
+        "title": "Handyman Service",
+        "description": "Expert engineering teams for preventative and reactive maintenance. We handle minor repairs around your home efficiently.",
+        "features": [
+          "Starting from AED 180.00",
+          "Broken hinges, latches and handles",
+          "Minor tile cracks and scuffs",
+          "Shelves, mirrors and picture frames",
+          "Jammed doors or windows"
+        ]
+      },
+      "electrical": {
+        "title": "Electrical Services",
+        "description": "Professional electrical maintenance company providing best electrical services in Dubai. Our works comply with strict standards to ensure safety.",
+        "features": [
+          "Starting from AED 180.00",
+          "Defective light fittings and sockets",
+          "Dirty electric panels and distribution boards",
+          "Loose electrical connections",
+          "Short circuits or incorrectly wired earth leakage"
         ]
       },
       "cleaning": {
-        "title": "Post-Move Cleaning",
-        "description": "Leave your old place spotless with our thorough deep cleaning service after you move out.",
+        "title": "Home Cleaning Services",
+        "description": "Best cleaning services in Dubai with ISO 9001: 2008 certified processes. From general housekeeping to specialized deep cleaning.",
         "features": [
-          "Complete deep cleaning",
-          "Eco-friendly products",
-          "Move-out inspection ready",
-          "Kitchen and bathroom focus",
-          "Satisfaction guaranteed"
+          "Starting from AED 205.00",
+          "General Home Cleaning",
+          "Swimming Pool Cleaning",
+          "Deep Cleaning (Occupied/Unoccupied)",
+          "External Window Cleaning"
         ]
       },
-      "constructionCleaning": {
-        "title": "Construction Cleaning",
-        "description": "Professional cleaning services for construction sites and renovation projects to ensure your space is ready for use.",
+      "painting": {
+        "title": "Painting Services",
+        "description": "Choose your perfect colours and we'll give you beautifully painted walls. We take the 'pain' out of painting.",
         "features": [
-          "Post-construction cleanup",
-          "Debris and dust removal",
-          "Deep cleaning of all surfaces",
-          "Window and fixture cleaning",
-          "Final inspection ready"
-        ]
-      },
-      "clearanceDisposal": {
-        "title": "Clearance and Disposal",
-        "description": "Complete clearance and disposal services for unwanted items, furniture, and waste materials.",
-        "features": [
-          "Complete item removal",
-          "Eco-friendly disposal methods",
-          "Recycling and donation options",
-          "Large item handling",
-          "Responsible waste management"
+          "Starting from AED 180.00",
+          "Internal and external villa painting",
+          "Pergola re-polishing",
+          "Road marking and parking lines",
+          "Spray painting of wooden doors"
         ]
       }
     },
@@ -355,130 +394,160 @@
   "pricingPage": {
     "hero": {
       "title": "Transparent Pricing",
-      "subtitle": "No hidden fees. Get instant quotes with transparent pricing.",
+      "subtitle": "No hidden fees. Professional home maintenance services with clear, upfront pricing in Dubai.",
       "cta": "Get Your Free Quote"
     },
     "factors": {
-      "title": "What Affects Moving Costs?",
-      "subtitle": "Several factors influence the final price of your move",
+      "title": "What Affects Maintenance Costs?",
+      "subtitle": "Several factors influence the final price of our services",
       "items": {
         "distance": {
-          "title": "Distance",
-          "description": "Local moves within the same city are typically less expensive than long-distance relocations."
+          "title": "Property Type",
+          "description": "The size and type of your property (apartment, villa, or office) affects the scope of work."
         },
         "volume": {
-          "title": "Volume",
-          "description": "The amount of items and furniture directly affects the truck size and crew needed."
+          "title": "Service Type",
+          "description": "Specific requirements like AC repair vs routine maintenance impact the technical expertise needed."
         },
         "accessibility": {
-          "title": "Accessibility",
-          "description": "Stairs, elevators, and parking availability can impact the moving time and cost."
+          "title": "Urgency",
+          "description": "Emergency call-outs and same-day services may have different rates than scheduled maintenance."
         },
         "services": {
-          "title": "Services",
-          "description": "Additional services like packing, unpacking, and storage add to the total cost."
+          "title": "Package Choice",
+          "description": "One-time services vs. comprehensive maintenance packages offer different value levels."
         },
         "timing": {
-          "title": "Timing",
-          "description": "Season and weekend moves may have higher rates than off-peak times."
+          "title": "Frequency",
+          "description": "Regular maintenance contracts often provide more cost-effective solutions than one-off repairs."
         }
       }
     },
     "estimates": {
-      "title": "Estimated Price Ranges - Moving Services",
-      "subtitle": "Get an idea of what your move might cost (prices vary by specific details)",
+      "title": "Maintenance Call-out Rates",
+      "subtitle": "Starting rates for our most common maintenance services in Dubai",
       "mostPopular": "Most Popular",
-      "localMove": "Local Move",
-      "longDistance": "Between",
+      "localMove": "Starting from",
+      "longDistance": "Starting from",
       "typicallyIncludes": "Typically includes:",
-      "disclaimer": "* Prices are estimates and may vary based on specific requirements, distance, and additional services. Get an accurate quote by filling out our form.",
+      "disclaimer": "* Prices are starting rates. Final quote may vary based on specific requirements and parts needed.",
       "sizes": {
         "studio": {
-          "title": "From 1 - 2.5 Room",
-          "local": "CHF 300 - 450",
-          "distance": "CHF 520 - 700",
-          "features": ["1-2 team members", "Small truck", "3-4 hours"]
+          "title": "AC Maintenance",
+          "local": "AED 215.00",
+          "distance": "AED 215.00",
+          "features": [
+            "Expert cleaning",
+            "Filter maintenance",
+            "Fault prevention",
+            "Efficiency check"
+          ]
         },
         "twoBedroom": {
-          "title": "From 3 - 4.5 Room",
-          "local": "CHF 450 - 700",
-          "distance": "CHF 880 - 1'200",
-          "features": ["2-3 team members", "Medium truck", "4-6 hours"]
+          "title": "Water Tank Cleaning",
+          "local": "AED 420.00",
+          "distance": "AED 420.00",
+          "features": [
+            "Complete disinfection",
+            "Residue removal",
+            "Scrubbing & washing",
+            "DM standards"
+          ]
         },
         "threeFourBedroom": {
-          "title": "5 Room or More",
-          "local": "CHF 700 - 1,100",
-          "distance": "CHF 1'540 - 2'000",
-          "features": ["3-4 team members", "Large truck", "6-8 hours"]
+          "title": "Electrical & Plumbing",
+          "local": "AED 315.00",
+          "distance": "AED 315.00",
+          "features": [
+            "Comprehensive check",
+            "Fault repair",
+            "Energy efficiency",
+            "Prevent breakdowns"
+          ]
         }
       }
     },
     "cleaningEstimates": {
-      "title": "Estimated Price Ranges - Cleaning Services",
-      "subtitle": "Professional cleaning services pricing (prices vary by property size and requirements)",
+      "title": "Cleaning Service Estimates",
+      "subtitle": "Professional cleaning services pricing for residential properties",
       "mostPopular": "Most Popular",
-      "priceLabel": "Between",
+      "priceLabel": "Starting from",
       "typicallyIncludes": "Typically includes:",
-      "disclaimer": "* Prices are estimates and may vary based on property size, condition, and specific cleaning requirements. Get an accurate quote by contacting us.",
+      "disclaimer": "* Prices depend on property size and condition. Contact us for a precise quote.",
       "sizes": {
         "studio": {
-          "title": "From 1 - 2.5 Room",
-          "price": "CHF 660 - 990",
-          "features": ["Deep cleaning", "Kitchen & bathroom focus", "Eco-friendly products", "Acceptance guaranteed"]
+          "title": "General Cleaning",
+          "price": "AED 205.00",
+          "features": [
+            "Professional housekeeping",
+            "Trusted team",
+            "Sparkling results",
+            "Flexible hours"
+          ]
         },
         "twoBedroom": {
-          "title": "From 3 - 4.5 Room",
-          "price": "CHF 1'210 - 1'800",
-          "features": ["Complete deep cleaning", "All rooms included", "Window cleaning", "Move-out ready"]
+          "title": "Deep Cleaning",
+          "price": "AED 284.00",
+          "features": [
+            "Move-in/out ready",
+            "Hard to reach areas",
+            "Disinfection",
+            "Thorough surfaces"
+          ]
         },
         "threeFourBedroom": {
-          "title": "5 Room or More",
-          "price": "CHF 2'240 - 2'800",
-          "features": ["Full property cleaning", "Balcony/terrace cleaning", "Final inspection ready", "Satisfaction guaranteed"]
+          "title": "Swimming Pool",
+          "price": "AED 299.00",
+          "features": [
+            "Crystal clear water",
+            "Murky pool fix",
+            "Routine maintenance",
+            "Safe chemical levels"
+          ]
         }
       }
     },
     "addOns": {
-      "title": "Add-On Services",
+      "title": "Common Call-out Fees",
       "items": {
-        "packing": "Professional Packing",
-        "unpacking": "Unpacking Service",
-        "materials": "Packing Materials",
-        "cleaning": "Post-Move Cleaning"
+        "packing": "AC Call-out",
+        "unpacking": "Plumbing Call-out",
+        "materials": "Electrical Call-out",
+        "cleaning": "Handyman Service"
       },
       "prices": {
-        "packing": "CHF 120 - 240",
-        "unpacking": "CHF 120 - 240",
-        "materials": "Free",
-        "cleaning": "CHF 100 - 240"
+        "packing": "AED 180.00",
+        "unpacking": "AED 180.00",
+        "materials": "AED 180.00",
+        "cleaning": "AED 180.00"
       }
     },
     "cta": {
-      "title": "Ready for Your Exact Quote?",
+      "title": "Ready for a Professional Service?",
       "subtitle": "Get personalized quotes in minutes — completely free",
       "button": "Get Free Quotes Now"
     }
   },
   "aboutPage": {
     "hero": {
-      "title": "Making Moving Simple",
-      "subtitle": "We're on a mission to transform the moving experience by providing trusted, professional moving services across Switzerland."
+      "title": "Quality Home Maintenance",
+      "subtitle": "We're on a mission to transform the home maintenance experience by providing trusted, professional technical services across Dubai."
     },
     "stats": {
-      "successfulMoves": "Successful Moves",
+      "successfulMoves": "Successful Tasks",
       "verifiedPartners": "Professional Team",
       "satisfactionRate": "Satisfaction Rate",
       "customerSupport": "Customer Support"
     },
     "story": {
       "title": "Our Story",
-      "paragraph1": "Meronatic Technical Services was born from a simple observation: moving shouldn't be stressful. After experiencing the challenges of coordinating moves firsthand, our founders realized there had to be a better way.",
-      "paragraph2": "We built Meronatic Technical Services to be the trusted service that brings transparency, reliability, and peace of mind to every move. By maintaining high standards and providing instant quotes, we've helped thousands of families and businesses relocate with confidence.",
-      "paragraph3": "Today, we're proud to be Switzerland's leading moving service provider, delivering professional moving services across the country. But we're just getting started."
+      "paragraph1": "Meronatic Technical Services (MTS) was born from a simple observation: home maintenance shouldn't be stressful. After experiencing the challenges of coordinating repairs firsthand, our founders realized there had to be a better way.",
+      "paragraph2": "We built MTS to be the trusted service that brings transparency, reliability, and peace of mind to every home. By maintaining high standards and providing instant quotes, we've helped thousands of families and businesses maintain their properties with confidence.",
+      "paragraph3": "Today, we're proud to be Dubai's leading home maintenance service provider, delivering professional technical services across the city. But we're just getting started."
     },
     "mission": {
       "title": "Our Mission",
-      "description": "To make every move simple, transparent, and stress-free by connecting people with trusted professionals and innovative tools that streamline the entire relocation process."
+      "description": "To make home maintenance simple, transparent, and stress-free by connecting people with trusted professionals and innovative tools that streamline the entire property care process."
     },
     "values": {
       "title": "Our Values",
@@ -486,15 +555,15 @@
       "items": {
         "customerFirst": {
           "title": "Customer First",
-          "description": "Your satisfaction and peace of mind are our top priorities in every move."
+          "description": "Your satisfaction and peace of mind are our top priorities in every service."
         },
         "trust": {
           "title": "Trust & Safety",
-          "description": "We carefully select every partner and ensure the highest quality service standards for your peace of mind."
+          "description": "We carefully select every team member and ensure the highest quality service standards for your peace of mind."
         },
         "excellence": {
           "title": "Excellence",
-          "description": "We're committed to delivering exceptional service on every single move."
+          "description": "We're committed to delivering exceptional service on every single task."
         }
       }
     },
@@ -511,7 +580,7 @@
         },
         "protection": {
           "title": "Customer Protection",
-          "description": "All moves include comprehensive protection and our satisfaction guarantee."
+          "description": "All services include comprehensive protection and our satisfaction guarantee."
         },
         "support": {
           "title": "Support",
@@ -537,61 +606,61 @@
       "contact": "Contact"
     },
     "step1": {
-      "title": "Moving Details",
-      "movingFrom": "Moving From",
-      "movingTo": "Moving To",
-      "fromPlaceholder": "e.g., Oerlikon, Zurich",
-      "toPlaceholder": "e.g., Plainpalais, Geneva",
-      "moveSize": "Move Size",
-      "selectMoveSize": "Select move size",
+      "title": "Service Details",
+      "movingFrom": "Service Location",
+      "movingTo": "Community/Area",
+      "fromPlaceholder": "e.g., Dubai Marina",
+      "toPlaceholder": "e.g., Jumeirah Lakes Towers",
+      "moveSize": "Property Type",
+      "selectMoveSize": "Select property type",
       "sizes": {
-        "studio": "Studio Apartment (1-2 rooms)",
-        "1bed": "1 Bedroom (2-3 rooms)",
-        "2bed": "2 Bedroom (3-4 rooms)",
-        "3bed": "3 Bedroom (4-5 rooms)",
-        "4bed+": "4+ Bedroom (6+ rooms)",
-        "office": "Office Space"
+        "studio": "Apartment (Studio/1BR)",
+        "1bed": "Large Apartment (2BR+)",
+        "2bed": "Small Villa/Townhouse",
+        "3bed": "Medium Villa",
+        "4bed+": "Large Villa/Mansion",
+        "office": "Office/Commercial Space"
       },
-      "currentFloor": "Current Floor",
-      "selectFloor": "Select floor",
+      "currentFloor": "Urgency Level",
+      "selectFloor": "Select urgency",
       "floors": {
-        "ground": "Ground Floor",
-        "1": "1st Floor",
-        "2": "2nd Floor",
-        "3": "3rd Floor",
-        "4+": "4th Floor or Higher"
+        "ground": "Standard (Within 48h)",
+        "1": "Urgent (Within 24h)",
+        "2": "Emergency (Same day)",
+        "3": "Scheduled",
+        "4+": "Periodic Maintenance"
       },
-      "elevatorAvailable": "Elevator available"
+      "elevatorAvailable": "Access permit required"
     },
     "step2": {
-      "title": "Additional Services",
-      "subtitle": "Select any additional services you need (optional)",
+      "title": "Specific Services",
+      "subtitle": "Select the maintenance services you require (optional)",
       "services": {
         "packing": {
-          "label": "Professional Packing",
-          "description": "Let our team pack your belongings safely"
+          "label": "AC Maintenance",
+          "description": "Cleaning, repair, and efficiency check"
         },
         "unpacking": {
-          "label": "Unpacking Service",
-          "description": "We'll unpack and arrange items in your new place"
+          "label": "Plumbing",
+          "description": "Leak fix, unblocking, and installations"
         },
         "boxes": {
-          "label": "Packing Materials",
-          "description": "Boxes, bubble wrap, tape, and other supplies"
+          "label": "Electrical",
+          "description": "Wiring, sockets, and panel maintenance"
         },
         "cleaning": {
-          "label": "Post-Move Cleaning",
-          "description": "Deep cleaning of your old residence"
+          "label": "Water Tank Cleaning",
+          "description": "Thorough disinfection and scrubbing"
         },
         "assembly": {
-          "label": "Furniture Assembly",
-          "description": "Assembly and disassembly of furniture"
+          "label": "Handyman",
+          "description": "Minor repairs and installations"
         }
       }
     },
     "step3": {
-      "title": "Schedule Your Move",
-      "preferredMoveDate": "Preferred Move Date",
+      "title": "Schedule Your Service",
+      "preferredMoveDate": "Preferred Service Date",
       "preferredTimeWindow": "Preferred Time Window",
       "selectTimeWindow": "Select time window",
       "timeWindows": {
@@ -614,11 +683,11 @@
       "privacyNotice": "By submitting this form, you agree to receive quotes from Meronatic Technical Services. Your information is secure and will not be shared with third parties."
     },
     "validation": {
-      "movingFromRequired": "Moving from is required",
-      "movingToRequired": "Moving to is required",
-      "moveSizeRequired": "Move size is required",
-      "floorsRequired": "Number of floors is required",
-      "moveDateRequired": "Move date is required",
+      "movingFromRequired": "Location is required",
+      "movingToRequired": "Area is required",
+      "moveSizeRequired": "Property type is required",
+      "floorsRequired": "Urgency level is required",
+      "moveDateRequired": "Service date is required",
       "timeWindowRequired": "Time window is required",
       "nameRequired": "Name is required",
       "emailRequired": "Email is required",
@@ -638,30 +707,30 @@
     "title": "Terms and Conditions",
     "lastUpdated": "Last updated: January 2024",
     "carrierObligations": {
-      "title": "Carrier Obligations",
-      "item1": "The carrier is obligated to provide the necessary transport vehicles for the execution of the order at the agreed time.",
-      "item2": "The carrier executes the order in accordance with the contract and with the necessary care.",
-      "item3": "Delivery of the goods at the destination must take place immediately upon arrival of the transport or by agreement."
+      "title": "Service Provider Obligations",
+      "item1": "The provider is obligated to send qualified technicians for the execution of the order at the agreed time.",
+      "item2": "The provider executes the order in accordance with the contract and with professional care.",
+      "item3": "Completion of the service must take place efficiently upon arrival or by agreement."
     },
     "clientObligations": {
       "title": "Client Obligations",
-      "item1": "The client is obligated to inform the carrier about the special nature of the transport goods and their susceptibility to damage.",
-      "item2": "The client must procure the required customs documents and is responsible for their accuracy.",
-      "item3": "The client is responsible for the parking permit and the blocking of parking spaces 48 hours before the start of the move.",
-      "item4": "All additional costs and expenses that arise due to delayed acceptance of the transport goods by the client are to be borne by the client."
+      "item1": "The client is obligated to inform the provider about any special requirements or access issues.",
+      "item2": "The client must ensure that all necessary permissions (gate passes/NOCs) are procured.",
+      "item3": "The client is responsible for providing access to the property at the start of the service.",
+      "item4": "All additional costs and expenses that arise due to delayed access by the client are to be borne by the client."
     },
     "pricing": {
       "title": "Pricing",
       "description": "The price is calculated according to effort or as a flat rate. For hourly effort, a minimum of 3 hours is charged.",
       "notIncluded": "The following expenses are not included in the price, subject to special agreements:",
       "items": {
-        "a": "The packing and unpacking of the moving goods.",
-        "b": "Special transport to or from the packing materials as well as their rental or purchase;",
-        "c": "The disassembly and assembly of complicated or new furniture that requires special time or the involvement of a specialist;",
-        "d": "The transport of refrigerators/freezers over 200 liters, pianos, grand pianos, safes and other items weighing more than 100 kg;",
-        "e": "Disassembly/assembly of lamps",
-        "f": "Additional effort for items whose transport must be carried out through windows or over balconies;",
-        "g": "Additional expenses or additional services in the interest of the move even without special order;"
+        "a": "Extra materials or spare parts not included in the basic quote;",
+        "b": "Specialized equipment hire if required for the specific task;",
+        "c": "Repairs of pre-existing damages that were not disclosed;",
+        "d": "Services outside the standard scope of work;",
+        "e": "Government or community permit fees;",
+        "f": "Additional labor for complex installations;",
+        "g": "Additional expenses or services in the interest of safety even without special order;"
       }
     },
     "cleaning": {
@@ -676,15 +745,15 @@
         "item5": "Weeding grass between garden slabs"
       }
     },
-    "furnitureLift": {
-      "title": "Furniture Lift",
-      "description": "Furniture lift will be set up when needed for CHF 350.-"
+    "emergencyService": {
+      "title": "Emergency Service",
+      "description": "Emergency call-outs outside of business hours are charged at a premium rate starting from AED 350."
     },
     "insurance": {
-      "title": "Insurance",
-      "description": "Damage to your furniture or movables caused by us is insured up to the maximum amount according to the following regulation. Please note that our insurance only pays the current value of the damaged goods and not their new value.",
-      "coverage": "The mentioned tariffs include business liability insurance with a liability of up to CHF 10,000,000.- The scope of coverage of the transport insurance is per moving truck up to max. CHF 50,000.-",
-      "reporting": "The customer is obligated to report the damage on the moving day, at the latest 2 days later. Reports not made in time cannot be processed."
+      "title": "Liability & Insurance",
+      "description": "Damage to property caused by our negligence is insured up to the maximum amount according to standard UAE regulations.",
+      "coverage": "The mentioned tariffs include business liability insurance with a liability of up to AED 1,000,000.",
+      "reporting": "The customer is obligated to report any issues on the service day, at the latest 24 hours later. Late reports may not be processed."
     },
     "cancellation": {
       "title": "Cancellation",
@@ -693,30 +762,30 @@
     },
     "payment": {
       "title": "Payment",
-      "description": "Moves and cleaning are generally to be paid in cash. Excluded are payments through an institution, such as social services, Pro Infirmis, company, etc.",
-      "international": "For transports abroad, 50% advance payment must be made."
+      "description": "Services are generally to be paid upon completion via cash, card, or bank transfer.",
+      "international": "For corporate contracts, billing terms can be negotiated."
     },
     "signature": "Date and Signature of Client"
   },
   "bookingSuccess": {
-    "noBookingData": "No booking data found",
+    "noBookingData": "No service data found",
     "returnHome": "Return Home",
     "title": "Request Sent!",
-    "subtitle": "We've received your quote request and will get back to you shortly",
+    "subtitle": "We've received your service request and will get back to you shortly",
     "whatHappensNext": "What Happens Next?",
     "steps": {
-      "step1": "Our team will review your quote request",
+      "step1": "Our team will review your maintenance request",
       "step2": "We'll contact you within 24 hours with a detailed quote",
-      "step3": "You can ask any questions or request modifications",
-      "step4": "Once approved, we'll schedule your move"
+      "step3": "A technician will be assigned to your case",
+      "step4": "We'll confirm the schedule and visit your property"
     },
-    "yourMoveDetails": "Your Move Details",
+    "yourMoveDetails": "Your Service Details",
     "date": "Date",
     "time": "Time",
-    "from": "From",
-    "to": "To",
+    "from": "Location",
+    "to": "Area",
     "needToMakeChanges": "Need to Make Changes?",
-    "contactSupport": "Contact our support team for any modifications to your booking",
+    "contactSupport": "Contact our support team for any modifications to your request",
     "returnToHome": "Return to Home"
   },
   "common": {
@@ -737,4 +806,3 @@
     "submit": "Submit"
   }
 }
-

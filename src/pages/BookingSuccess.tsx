@@ -117,13 +117,13 @@ const BookingSuccess = () => {
               {t("bookingSuccess.contactSupport")}
             </p>
             <div className="flex flex-wrap justify-center gap-4">
-              <a href="tel:0799000192" className="flex items-center text-primary hover:text-primary-hover transition-colors">
+              <a href="tel:+971563921344" className="flex items-center text-primary hover:text-primary-hover transition-colors">
                 <Phone className="h-4 w-4 mr-2" />
-                <span className="font-medium">079 900 01 92</span>
+                <span className="font-medium">+971 56 392 1344</span>
               </a>
-              <a href="mailto:info@meronatic.ch" className="flex items-center text-primary hover:text-primary-hover transition-colors">
+              <a href="mailto:info@meronatic.com" className="flex items-center text-primary hover:text-primary-hover transition-colors">
                 <Mail className="h-4 w-4 mr-2" />
-                <span className="font-medium">info@meronatic.ch</span>
+                <span className="font-medium">info@meronatic.com</span>
               </a>
             </div>
           </div>

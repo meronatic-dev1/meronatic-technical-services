@@ -83,14 +83,14 @@ const Contact = () => {
     {
       icon: Phone,
       title: t("contact.phone"),
-      detail: "079 900 01 92",
-      link: "tel:0799000192",
+      detail: "+971 56 392 1344",
+      link: "tel:+971563921344",
     },
     {
       icon: Mail,
       title: t("contact.email"),
-      detail: "info@meronatic.ch",
-      link: "mailto:info@meronatic.ch",
+      detail: "info@meronatic.com",
+      link: "mailto:info@meronatic.com",
     },
     {
       icon: MapPin,

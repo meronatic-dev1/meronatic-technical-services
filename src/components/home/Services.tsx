@@ -1,4 +1,4 @@
-import { Home, Building2, Package, Sparkles, Hammer, Trash2 } from "lucide-react";
+import { Droplets, Wind, Wrench, Sparkles, Hammer, Zap, Paintbrush } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
@@ -7,40 +7,40 @@ const Services = () => {
   const { t } = useTranslation();
   const services = [
     {
-      icon: Home,
-      title: t("services.items.homeMoving.title"),
-      description: t("services.items.homeMoving.description"),
-      features: t("services.items.homeMoving.features", { returnObjects: true }) as string[],
+      icon: Droplets,
+      title: t("services.items.waterTank.title"),
+      description: t("services.items.waterTank.description"),
+      features: t("services.items.waterTank.features", { returnObjects: true }) as string[],
     },
     {
-      icon: Building2,
-      title: t("services.items.officeMoving.title"),
-      description: t("services.items.officeMoving.description"),
-      features: t("services.items.officeMoving.features", { returnObjects: true }) as string[],
+      icon: Wind,
+      title: t("services.items.acMaintenance.title"),
+      description: t("services.items.acMaintenance.description"),
+      features: t("services.items.acMaintenance.features", { returnObjects: true }) as string[],
     },
     {
-      icon: Package,
-      title: t("services.items.packing.title"),
-      description: t("services.items.packing.description"),
-      features: t("services.items.packing.features", { returnObjects: true }) as string[],
+      icon: Wrench,
+      title: t("services.items.plumbing.title"),
+      description: t("services.items.plumbing.description"),
+      features: t("services.items.plumbing.features", { returnObjects: true }) as string[],
+    },
+    {
+      icon: Hammer,
+      title: t("services.items.handyman.title"),
+      description: t("services.items.handyman.description"),
+      features: t("services.items.handyman.features", { returnObjects: true }) as string[],
+    },
+    {
+      icon: Zap,
+      title: t("services.items.electrical.title"),
+      description: t("services.items.electrical.description"),
+      features: t("services.items.electrical.features", { returnObjects: true }) as string[],
     },
     {
       icon: Sparkles,
       title: t("services.items.cleaning.title"),
       description: t("services.items.cleaning.description"),
       features: t("services.items.cleaning.features", { returnObjects: true }) as string[],
-    },
-    {
-      icon: Hammer,
-      title: t("services.items.constructionCleaning.title"),
-      description: t("services.items.constructionCleaning.description"),
-      features: t("services.items.constructionCleaning.features", { returnObjects: true }) as string[],
-    },
-    {
-      icon: Trash2,
-      title: t("services.items.clearanceDisposal.title"),
-      description: t("services.items.clearanceDisposal.description"),
-      features: t("services.items.clearanceDisposal.features", { returnObjects: true }) as string[],
     },
   ];
 

@@ -8,40 +8,40 @@
     "getFreeQuotes": "Obtenir des devis gratuits"
   },
   "hero": {
-    "title": "Déménagez avec",
-    "titleHighlight": "Confiance",
-    "subtitle": "Obtenez des devis instantanés. Vérifiez nos prix, lisez les avis et réservez votre déménagement en quelques minutes.",
+    "title": "Maintenance résidentielle avec",
+    "titleHighlight": "MTS",
+    "subtitle": "Services professionnels de maintenance à domicile à Dubaï. Obtenez des devis instantanés pour la réparation de clim, la plomberie, l'électricité et plus en quelques minutes.",
     "trustBadges": {
       "fullyInsured": "Entièrement fiable",
       "verifiedPartners": "Équipe professionnelle",
-      "movesPerMonth": "500+ déménagements/mois"
+      "movesPerMonth": "1000+ Tâches/Mois"
     },
     "form": {
       "title": "Obtenez votre devis gratuit",
-      "movingFrom": "Déménager de",
-      "movingTo": "Déménager vers",
-      "fromPlaceholder": "ex. Zurich",
-      "toPlaceholder": "ex. Genève",
+      "movingFrom": "Emplacement",
+      "movingTo": "Service requis",
+      "fromPlaceholder": "ex. Dubai Marina",
+      "toPlaceholder": "ex. Entretien de clim",
       "compareOffers": "Obtenir un devis",
-      "disclaimer": "Devis gratuits • Sans engagement • Comparaison instantanée"
+      "disclaimer": "Devis gratuits • Sans engagement • Équipe d'experts"
     },
     "stats": {
       "satisfaction": "Satisfaction",
       "support": "Support",
-      "moves": "Déménagements"
+      "moves": "Services"
     }
   },
   "howItWorks": {
     "title": "Comment ça marche",
-    "subtitle": "Réserver votre déménagement est simple et sans stress",
+    "subtitle": "Réserver votre service est simple et sans stress",
     "steps": {
       "step1": {
-        "title": "Demandez votre déménagement",
-        "description": "Remplissez un formulaire simple avec les détails de votre déménagement. Prend moins de 2 minutes."
+        "title": "Sélectionnez le service",
+        "description": "Parcourez la liste de nos offres de maintenance de qualité et choisissez le service dont vous avez besoin."
       },
       "step2": {
         "title": "Obtenir un devis",
-        "description": "Recevez votre devis de Meronatic Technical Services avec des prix transparents et des détails de service."
+        "description": "Recevez votre devis de Meronatic Technical Services avec des tarifs transparents et des détails de service."
       },
       "step3": {
         "title": "Réservez et détendez-vous",
@@ -54,40 +54,60 @@
     "subtitle": "Solutions de déménagement complètes adaptées à vos besoins",
     "viewAll": "Voir tous les services",
     "items": {
-      "homeMoving": {
-        "title": "Déménagement résidentiel",
-        "description": "Services de déménagement résidentiel complets avec manipulation soigneuse de vos biens.",
-        "features": ["Aide à l'emballage", "Démontage de meubles", "Transport sécurisé", "Location gratuite de cartons de déménagement", "Livraison et collecte de matériaux d'emballage"]
+      "waterTank": {
+        "title": "Nettoyage de réservoir d'eau",
+        "description": "Assurez-vous que votre eau est propre et sûre grâce à notre processus complet de désinfection et de nettoyage.",
+        "features": [
+          "Vidange complète",
+          "Brossage des parois",
+          "Désinfection UV",
+          "Test de qualité de l'eau",
+          "Certifié par la municipalité de Dubaï"
+        ]
       },
-      "officeMoving": {
-        "title": "Déménagement de bureau",
-        "description": "Minimisez les temps d'arrêt avec nos services efficaces de relocalisation d'entreprise.",
-        "features": ["Déménagement après heures"]
+      "acMaintenance": {
+        "title": "Entretien de clim",
+        "description": "Gardez votre maison au frais avec nos services experts de réparation et d'entretien de climatisation.",
+        "features": [
+          "Nettoyage des filtres",
+          "Recharge de gaz",
+          "Vérification du compresseur",
+          "Détection de fuites",
+          "Service d'urgence disponible"
+        ]
       },
-      "packing": {
-        "title": "Services d'emballage",
-        "description": "Emballage professionnel avec des matériaux de qualité pour protéger vos articles.",
-        "features": ["Matériaux de qualité", "Emballage expert", "Système d'étiquetage"]
+      "plumbing": {
+        "title": "Plomberie",
+        "description": "Des fuites aux nouvelles installations, nos plombiers s'occupent de tout.",
+        "features": [
+          "Réparation de fuites",
+          "Débouchage de drains",
+          "Remplacement de robinets",
+          "Entretien de pompes",
+          "Urgence 24/7"
+        ]
       },
-      "assembly": {
-        "title": "Montage de meubles",
-        "description": "Assemblage et démontage expert de meubles et d'équipements.",
-        "features": ["Tous types de meubles", "Outils fournis", "Service rapide"]
+      "electrical": {
+        "title": "Électricité",
+        "description": "Solutions électriques sûres et fiables pour votre maison ou bureau.",
+        "features": [
+          "Recherche de pannes",
+          "Mise à niveau du tableau",
+          "Installation de luminaires",
+          "Recâblage",
+          "Inspections de sécurité"
+        ]
       },
-      "cleaning": {
-        "title": "Nettoyage après déménagement",
-        "description": "Laissez votre ancien lieu impeccable avec notre service de nettoyage approfondi.",
-        "features": ["Nettoyage approfondi", "Produits écologiques", "Prêt pour le départ", "Acceptation garantie"]
-      },
-      "constructionCleaning": {
-        "title": "Nettoyage de construction",
-        "description": "Services de nettoyage professionnels pour les chantiers de construction et les projets de rénovation.",
-        "features": ["Nettoyage post-construction", "Enlèvement des débris", "Nettoyage approfondi", "Prêt pour inspection finale"]
-      },
-      "clearanceDisposal": {
-        "title": "Débarras et élimination",
-        "description": "Services complets de débarras et d'élimination pour les articles et meubles indésirables.",
-        "features": ["Enlèvement d'articles", "Élimination écologique", "Options de recyclage", "Débarras complet"]
+      "handyman": {
+        "title": "Bricolage",
+        "description": "Aide professionnelle pour le montage, les réparations et l'entretien général.",
+        "features": [
+          "Montage de meubles",
+          "Support mural TV",
+          "Pose de cadres",
+          "Petites réparations",
+          "Travaux de perçage"
+        ]
       }
     }
   },
@@ -114,7 +134,7 @@
     }
   },
   "footer": {
-    "description": "Services professionnels de déménagement et d'emballage avec tarification transparente dans toute la Suisse.",
+    "description": "Services professionnels de déménagement et d'emballage avec tarification transparente dans toute la Dubaï.",
     "services": "Services",
     "company": "Entreprise",
     "contactUs": "Contactez-nous",
@@ -143,7 +163,7 @@
     "phone": "Téléphone",
     "email": "E-mail",
     "locations": "Emplacements",
-    "locationsText": "Hohenstieglen 2, 8152 Opfikon ZH",
+    "locationsText": "Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, U.A.E.",
     "businessHours": "Heures d'ouverture",
     "mondayFriday": "Lundi - Vendredi",
     "saturdaySunday": "Samedi - Dimanche",
@@ -187,7 +207,7 @@
       },
       "q3": {
         "question": "Combien coûte un déménagement ?",
-        "answer": "Les coûts de déménagement varient selon la distance, le volume et les services nécessaires. Nous fournissons des prix transparents à l'avance afin que vous sachiez exactement ce que vous paierez. La plupart des déménagements locaux coûtent entre 300 et 1 000 CHF."
+        "answer": "Les coûts de déménagement varient selon la distance, le volume et les services nécessaires. Nous fournissons des prix transparents à l'avance afin que vous sachiez exactement ce que vous paierez. La plupart des déménagements locaux coûtent entre 300 et 1 000 AED."
       },
       "q4": {
         "question": "Puis-je obtenir de l'aide pour l'emballage ?",
@@ -203,7 +223,7 @@
       },
       "q7": {
         "question": "Desservez-vous ma région ?",
-        "answer": "Nous desservons actuellement toutes les grandes villes de Suisse, notamment Zurich, Genève, Bâle, Berne, Lausanne et Lucerne. Entrez vos codes postaux pour vérifier si nous desservons votre région."
+        "answer": "Nous desservons actuellement toutes les grandes villes de Dubaï, notamment Zurich, Genève, Bâle, Berne, Lausanne et Lucerne. Entrez vos codes postaux pour vérifier si nous desservons votre région."
       },
       "q8": {
         "question": "Puis-je reporter mon déménagement ?",
@@ -395,21 +415,33 @@
       "sizes": {
         "studio": {
           "title": "De 1 - 2,5 pièces",
-          "local": "CHF 300 - 450",
-          "distance": "CHF 520 - 700",
-          "features": ["1-2 membres d'équipe", "Petit camion", "3-4 heures"]
+          "local": "AED 300 - 450",
+          "distance": "AED 520 - 700",
+          "features": [
+            "1-2 membres d'équipe",
+            "Petit camion",
+            "3-4 heures"
+          ]
         },
         "twoBedroom": {
           "title": "De 3 - 4,5 pièces",
-          "local": "CHF 450 - 700",
-          "distance": "CHF 880 - 1'200",
-          "features": ["2-3 membres d'équipe", "Camion moyen", "4-6 heures"]
+          "local": "AED 450 - 700",
+          "distance": "AED 880 - 1'200",
+          "features": [
+            "2-3 membres d'équipe",
+            "Camion moyen",
+            "4-6 heures"
+          ]
         },
         "threeFourBedroom": {
           "title": "5 pièces ou plus",
-          "local": "CHF 700 - 1,100",
-          "distance": "CHF 1'540 - 2'000",
-          "features": ["3-4 membres d'équipe", "Grand camion", "6-8 heures"]
+          "local": "AED 700 - 1,100",
+          "distance": "AED 1'540 - 2'000",
+          "features": [
+            "3-4 membres d'équipe",
+            "Grand camion",
+            "6-8 heures"
+          ]
         }
       }
     },
@@ -423,18 +455,33 @@
       "sizes": {
         "studio": {
           "title": "De 1 - 2,5 pièces",
-          "price": "CHF 660 - 990",
-          "features": ["Nettoyage approfondi", "Focus cuisine et salle de bain", "Produits écologiques", "Acceptation garantie"]
+          "price": "AED 660 - 990",
+          "features": [
+            "Nettoyage approfondi",
+            "Focus cuisine et salle de bain",
+            "Produits écologiques",
+            "Acceptation garantie"
+          ]
         },
         "twoBedroom": {
           "title": "De 3 - 4,5 pièces",
-          "price": "CHF 1'210 - 1'800",
-          "features": ["Nettoyage approfondi complet", "Toutes les pièces incluses", "Nettoyage des fenêtres", "Prêt pour le départ"]
+          "price": "AED 1'210 - 1'800",
+          "features": [
+            "Nettoyage approfondi complet",
+            "Toutes les pièces incluses",
+            "Nettoyage des fenêtres",
+            "Prêt pour le départ"
+          ]
         },
         "threeFourBedroom": {
           "title": "5 pièces ou plus",
-          "price": "CHF 2'240 - 2'800",
-          "features": ["Nettoyage complet du bien", "Nettoyage balcon/terrasse", "Prêt pour inspection finale", "Garantie de satisfaction"]
+          "price": "AED 2'240 - 2'800",
+          "features": [
+            "Nettoyage complet du bien",
+            "Nettoyage balcon/terrasse",
+            "Prêt pour inspection finale",
+            "Garantie de satisfaction"
+          ]
         }
       }
     },
@@ -447,10 +494,10 @@
         "cleaning": "Nettoyage après déménagement"
       },
       "prices": {
-        "packing": "CHF 120 - 240",
-        "unpacking": "CHF 120 - 240",
+        "packing": "AED 120 - 240",
+        "unpacking": "AED 120 - 240",
         "materials": "Gratuit",
-        "cleaning": "CHF 100 - 240"
+        "cleaning": "AED 100 - 240"
       }
     },
     "cta": {
@@ -462,7 +509,7 @@
   "aboutPage": {
     "hero": {
       "title": "Rendre le déménagement simple",
-      "subtitle": "Nous avons pour mission de transformer l'expérience de déménagement en fournissant des services de déménagement professionnels de confiance dans toute la Suisse."
+      "subtitle": "Nous avons pour mission de transformer l'expérience de déménagement en fournissant des services de déménagement professionnels de confiance dans toute la Dubaï."
     },
     "stats": {
       "successfulMoves": "Déménagements réussis",
@@ -474,7 +521,7 @@
       "title": "Notre histoire",
       "paragraph1": "Meronatic Technical Services est né d'une simple observation : le déménagement ne devrait pas être stressant. Après avoir vécu les défis de la coordination des déménagements de première main, nos fondateurs ont réalisé qu'il devait y avoir une meilleure façon.",
       "paragraph2": "Nous avons construit Meronatic Technical Services pour être le service de confiance qui apporte transparence, fiabilité et tranquillité d'esprit à chaque déménagement. En maintenant des normes élevées et en fournissant des devis instantanés, nous avons aidé des milliers de familles et d'entreprises à déménager en toute confiance.",
-      "paragraph3": "Aujourd'hui, nous sommes fiers d'être le principal fournisseur de services de déménagement en Suisse, offrant des services de déménagement professionnels dans tout le pays. Mais nous ne faisons que commencer."
+      "paragraph3": "Aujourd'hui, nous sommes fiers d'être le principal fournisseur de services de déménagement en Dubaï, offrant des services de déménagement professionnels dans tout le pays. Mais nous ne faisons que commencer."
     },
     "mission": {
       "title": "Notre mission",
@@ -678,12 +725,12 @@
     },
     "furnitureLift": {
       "title": "Monte-meubles",
-      "description": "Le monte-meubles sera installé en cas de besoin pour 350 CHF."
+      "description": "Le monte-meubles sera installé en cas de besoin pour 350 AED."
     },
     "insurance": {
       "title": "Assurance",
       "description": "Les dommages causés à vos meubles ou biens mobiliers par nos soins sont assurés jusqu'au montant maximum selon la réglementation suivante. Veuillez noter que notre assurance ne paie que la valeur actuelle des biens endommagés et non leur valeur neuve.",
-      "coverage": "Les tarifs mentionnés comprennent une assurance responsabilité civile professionnelle avec une responsabilité allant jusqu'à 10 000 000 CHF. La portée de la couverture de l'assurance transport est par camion de déménagement jusqu'à un maximum de 50 000 CHF.",
+      "coverage": "Les tarifs mentionnés comprennent une assurance responsabilité civile professionnelle avec une responsabilité allant jusqu'à 10 000 000 AED. La portée de la couverture de l'assurance transport est par camion de déménagement jusqu'à un maximum de 50 000 AED.",
       "reporting": "Le client s'engage à signaler le sinistre le jour du déménagement, au plus tard 2 jours plus tard. Les déclarations non faites à temps ne peuvent pas être traitées."
     },
     "cancellation": {
@@ -737,4 +784,3 @@
     "submit": "Soumettre"
   }
 }
-

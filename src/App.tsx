@@ -18,6 +18,7 @@ import Terms from "./pages/Terms";
 import NotFound from "./pages/NotFound";
 import ScrollToTop from "./components/ScrollToTop";
 import PageTransition from "./components/PageTransition";
+import ChatwootWidget from "./components/ChatwootWidget";
 
 const queryClient = new QueryClient();
 
@@ -53,6 +54,7 @@ const App = () => (
 			<Sonner />
 			<BrowserRouter>
 				<ScrollToTop />
+				<ChatwootWidget />
 				<AnimatedRoutes />
 			</BrowserRouter>
 		</TooltipProvider>

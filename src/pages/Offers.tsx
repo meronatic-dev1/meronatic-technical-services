@@ -18,49 +18,49 @@ const Offers = () => {
   const mockOffers = [
     {
       id: 1,
-      company: "Meronatic Technical Services Standard",
+      company: "MTS Standard Maintenance",
       rating: 4.9,
       reviews: 342,
-      price: 1250,
+      price: 180,
       earliestSlot: "Tomorrow",
       badges: ["Top Rated", "Insured"],
-      inclusions: ["2 Team Members", "Moving Truck", "Basic Insurance", "Loading/Unloading"],
+      inclusions: ["1 Team Member", "Service Vehicle", "Basic Insurance", "Inspection"],
       avatar: "RM",
       color: "from-primary to-accent",
     },
     {
       id: 2,
-      company: "Meronatic Technical Services Express",
+      company: "MTS Express Repair",
       rating: 4.8,
       reviews: 289,
-      price: 1150,
-      earliestSlot: "In 2 days",
+      price: 215,
+      earliestSlot: "In 2 hours",
       badges: ["Best Value", "Fast"],
-      inclusions: ["3 Team Members", "Moving Truck", "Basic Insurance", "Packing Materials"],
+      inclusions: ["1 Team Member", "Service Vehicle", "Basic Insurance", "Rapid Repair"],
       avatar: "SR",
       color: "from-accent to-primary",
     },
     {
       id: 3,
-      company: "Meronatic Technical Services Premium",
+      company: "MTS Premium Care",
       rating: 5.0,
       reviews: 156,
-      price: 1450,
+      price: 420,
       earliestSlot: "Tomorrow",
       badges: ["Premium", "Insured"],
-      inclusions: ["4 Team Members", "Large Truck", "Full Insurance", "Packing Service", "Furniture Protection"],
+      inclusions: ["2 Team Members", "Service Truck", "Full Insurance", "Deep Cleaning", "Full Inspection"],
       avatar: "PM",
       color: "from-primary to-primary-hover",
     },
     {
       id: 4,
-      company: "Meronatic Technical Services Basic",
+      company: "MTS Basic Call-out",
       rating: 4.7,
       reviews: 421,
-      price: 1050,
-      earliestSlot: "In 3 days",
+      price: 180,
+      earliestSlot: "In 3 hours",
       badges: ["Budget Friendly"],
-      inclusions: ["2 Team Members", "Moving Van", "Basic Insurance"],
+      inclusions: ["1 Team Member", "Service Van", "Basic Insurance"],
       avatar: "CP",
       color: "from-accent to-primary",
     },
@@ -88,13 +88,13 @@ const Offers = () => {
               Available Offers
             </h1>
             <p className="text-muted-foreground">
-              We have {mockOffers.length} service options for your route
+              We have {mockOffers.length} service options for your request
             </p>
             <div className="mt-4 p-4 bg-background rounded-lg border border-border inline-flex items-center space-x-2 text-sm">
-              <span className="text-muted-foreground">Moving from</span>
-              <span className="font-medium text-foreground">{quoteData.fromAddress || "Zurich"}</span>
-              <span className="text-muted-foreground">to</span>
-              <span className="font-medium text-foreground">{quoteData.toAddress || "Geneva"}</span>
+              <span className="text-muted-foreground">Location:</span>
+              <span className="font-medium text-foreground">{quoteData.fromAddress || "Dubai Marina"}</span>
+              <span className="text-muted-foreground">| Service:</span>
+              <span className="font-medium text-foreground">{quoteData.toAddress || "AC Maintenance"}</span>
             </div>
           </div>
 
@@ -141,7 +141,7 @@ const Offers = () => {
                           </h3>
                           <div className="flex flex-col items-end">
                             <div className="text-3xl font-heading font-bold text-primary">
-                              CHF {offer.price.toLocaleString()}
+                              AED {offer.price.toLocaleString()}
                             </div>
                             <div className="text-xs text-muted-foreground">Total estimate</div>
                           </div>

@@ -64,7 +64,7 @@ const Hero = () => {
             {/* Quick Quote Form */}
             <form onSubmit={handleQuickQuote} className="bg-background rounded-2xl p-6 lg:p-8 shadow-medium border border-border space-y-4">
               <h3 className="text-lg font-heading font-semibold text-foreground">{t("hero.form.title")}</h3>
-              
+
               <div className="grid sm:grid-cols-2 gap-4">
                 <div className="space-y-2">
                   <Label htmlFor="fromPostcode" className="text-sm font-medium flex items-center space-x-2">
@@ -81,7 +81,7 @@ const Hero = () => {
                     required
                   />
                 </div>
-                
+
                 <div className="space-y-2">
                   <Label htmlFor="toPostcode" className="text-sm font-medium flex items-center space-x-2">
                     <MapPin className="h-4 w-4 text-primary" />
@@ -115,12 +115,12 @@ const Hero = () => {
             <div className="absolute inset-0 rounded-3xl overflow-hidden shadow-lift">
               <img
                 src={heroImage}
-                alt="Professional moving team loading boxes"
+                alt="Professional home maintenance technicians at work"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-foreground/10 to-transparent"></div>
             </div>
-            
+
             {/* Floating Stats */}
             <div className="absolute bottom-8 left-8 right-8 grid grid-cols-3 gap-4">
               <div className="bg-background/95 backdrop-blur-sm rounded-xl p-4 shadow-medium border border-border">

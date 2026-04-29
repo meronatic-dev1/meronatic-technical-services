@@ -1,6 +1,6 @@
 # Movu - Professional Moving & Packing Services
 
-A modern web application for connecting customers with verified movers across Switzerland. Get instant quotes, compare prices, and book your perfect moving partner.
+A modern web application for connecting customers with verified movers across Dubai. Get instant quotes, compare prices, and book your perfect moving partner.
 
 ## Features
 

@@ -21,10 +21,10 @@ const Booking = () => {
   }
 
   const addOns = [
-    { name: "Packing Service", selected: quoteData.packing, price: 250 },
-    { name: "Unpacking Service", selected: quoteData.unpacking, price: 200 },
-    { name: "Packing Materials", selected: quoteData.boxes, price: 150 },
-    { name: "Post-Move Cleaning", selected: quoteData.cleaning, price: 300 },
+    { name: "AC Maintenance", selected: quoteData.packing, price: 180 },
+    { name: "Plumbing Service", selected: quoteData.unpacking, price: 180 },
+    { name: "Electrical Check", selected: quoteData.boxes, price: 180 },
+    { name: "General Cleaning", selected: quoteData.cleaning, price: 205 },
   ];
 
   const selectedAddOns = addOns.filter((addon) => addon.selected);
@@ -78,7 +78,7 @@ const Booking = () => {
               <div className="bg-background rounded-2xl p-6 lg:p-8 shadow-soft border border-border">
                 <h2 className="text-xl font-heading font-semibold text-foreground mb-6 flex items-center">
                   <MapPin className="h-5 w-5 mr-2 text-primary" />
-                  Moving Details
+                  Service Details
                 </h2>
                 
                 <div className="space-y-4">
@@ -95,13 +95,13 @@ const Booking = () => {
 
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div>
-                      <p className="text-sm text-muted-foreground mb-1">Move Size</p>
+                      <p className="text-sm text-muted-foreground mb-1">Property Type</p>
                       <p className="font-medium text-foreground capitalize">{quoteData.moveSize}</p>
                     </div>
                     <div>
-                      <p className="text-sm text-muted-foreground mb-1">Floor</p>
+                      <p className="text-sm text-muted-foreground mb-1">Urgency</p>
                       <p className="font-medium text-foreground">
-                        {quoteData.floors} {quoteData.elevator ? "(Elevator available)" : ""}
+                        {quoteData.floors} {quoteData.elevator ? "(Access permit required)" : ""}
                       </p>
                     </div>
                   </div>
@@ -117,7 +117,7 @@ const Booking = () => {
                 
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
-                    <p className="text-sm text-muted-foreground mb-1">Move Date</p>
+                    <p className="text-sm text-muted-foreground mb-1">Service Date</p>
                     <p className="font-medium text-foreground">
                       {new Date(quoteData.moveDate).toLocaleDateString("en-GB", {
                         weekday: "long",
@@ -185,8 +185,8 @@ const Booking = () => {
 
                 <div className="space-y-4 mb-6">
                   <div className="flex justify-between text-sm">
-                    <span className="text-muted-foreground">Base Moving Service</span>
-                    <span className="font-medium text-foreground">CHF {offer.price.toLocaleString()}</span>
+                    <span className="text-muted-foreground">Base Maintenance Service</span>
+                    <span className="font-medium text-foreground">AED {offer.price.toLocaleString()}</span>
                   </div>
 
                   {selectedAddOns.length > 0 && (
@@ -195,7 +195,7 @@ const Booking = () => {
                       {selectedAddOns.map((addon, idx) => (
                         <div key={idx} className="flex justify-between text-sm mb-2">
                           <span className="text-muted-foreground">{addon.name}</span>
-                          <span className="font-medium text-foreground">CHF {addon.price}</span>
+                          <span className="font-medium text-foreground">AED {addon.price}</span>
                         </div>
                       ))}
                     </div>
@@ -204,11 +204,11 @@ const Booking = () => {
                   <div className="pt-4 border-t border-border space-y-2">
                     <div className="flex justify-between text-sm">
                       <span className="text-muted-foreground">Subtotal</span>
-                      <span className="font-medium text-foreground">CHF {subtotal.toLocaleString()}</span>
+                      <span className="font-medium text-foreground">AED {subtotal.toLocaleString()}</span>
                     </div>
                     <div className="flex justify-between text-sm">
                       <span className="text-muted-foreground">VAT (15%)</span>
-                      <span className="font-medium text-foreground">CHF {vat.toFixed(2)}</span>
+                      <span className="font-medium text-foreground">AED {vat.toFixed(2)}</span>
                     </div>
                   </div>
 
@@ -216,7 +216,7 @@ const Booking = () => {
                     <div className="flex justify-between">
                       <span className="font-heading font-semibold text-foreground">Total</span>
                       <span className="text-2xl font-heading font-bold text-primary">
-                        CHF {total.toLocaleString()}
+                        AED {total.toLocaleString()}
                       </span>
                     </div>
                   </div>
@@ -251,7 +251,7 @@ const Booking = () => {
                 </Button>
 
                 <p className="text-xs text-center text-muted-foreground mt-4">
-                  Secure booking • Full refund if cancelled 48h before move
+                  Secure booking • Full refund if cancelled 48h before service
                 </p>
               </div>
             </div>

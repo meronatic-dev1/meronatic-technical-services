@@ -8,36 +8,36 @@
     "getFreeQuotes": "Ottieni preventivi gratuiti"
   },
   "hero": {
-    "title": "Traslochi con",
-    "titleHighlight": "Fiducia",
-    "subtitle": "Ottieni preventivi istantanei. Controlla i nostri prezzi, leggi recensioni e prenota il tuo trasloco in pochi minuti.",
+    "title": "Manutenzione domestica con",
+    "titleHighlight": "MTS",
+    "subtitle": "Servizi professionali di manutenzione casa a Dubai. Ottieni preventivi istantanei per riparazione aria condizionata, idraulica, elettricità e altro in pochi minuti.",
     "trustBadges": {
       "fullyInsured": "Completamente affidabile",
       "verifiedPartners": "Team professionale",
-      "movesPerMonth": "500+ traslochi/mese"
+      "movesPerMonth": "1000+ Compiti/Mese"
     },
     "form": {
       "title": "Ottieni il tuo preventivo gratuito",
-      "movingFrom": "Trasloco da",
-      "movingTo": "Trasloco verso",
-      "fromPlaceholder": "es. Zurigo",
-      "toPlaceholder": "es. Ginevra",
+      "movingFrom": "Posizione",
+      "movingTo": "Servizio richiesto",
+      "fromPlaceholder": "es. Dubai Marina",
+      "toPlaceholder": "es. Manutenzione aria condizionata",
       "compareOffers": "Ottieni preventivo",
-      "disclaimer": "Preventivi gratuiti • Nessun impegno • Confronto istantaneo"
+      "disclaimer": "Preventivi gratuiti • Nessun impegno • Team di esperti"
     },
     "stats": {
       "satisfaction": "Soddisfazione",
       "support": "Supporto",
-      "moves": "Traslochi"
+      "moves": "Servizi"
     }
   },
   "howItWorks": {
     "title": "Come funziona",
-    "subtitle": "Prenotare il tuo trasloco è semplice e senza stress",
+    "subtitle": "Prenotare il tuo servizio è semplice e senza stress",
     "steps": {
       "step1": {
-        "title": "Richiedi il tuo trasloco",
-        "description": "Compila un semplice modulo con i dettagli del tuo trasloco. Richiede meno di 2 minuti."
+        "title": "Seleziona il servizio",
+        "description": "Sfoglia l'elenco delle nostre offerte di manutenzione casa di qualità e scegli il servizio di cui hai bisogno."
       },
       "step2": {
         "title": "Ottieni preventivo",
@@ -51,43 +51,63 @@
   },
   "services": {
     "title": "I nostri servizi",
-    "subtitle": "Soluzioni di trasloco complete su misura per le tue esigenze",
+    "subtitle": "Soluzioni professionali di manutenzione a Dubai",
     "viewAll": "Visualizza tutti i servizi",
     "items": {
-      "homeMoving": {
-        "title": "Traslochi residenziali",
-        "description": "Servizi completi di trasloco residenziale con gestione attenta dei tuoi beni.",
-        "features": ["Assistenza imballaggio", "Smontaggio mobili", "Trasporto sicuro", "Noleggio gratuito di scatole per traslochi", "Consegna e ritiro di materiali di imballaggio"]
+      "waterTank": {
+        "title": "Pulizia serbatoio acqua",
+        "description": "Assicurati che la tua acqua sia pulita e sicura con il nostro accurato processo di disinfezione e pulizia.",
+        "features": [
+          "Svuotamento completo",
+          "Spazzolatura pareti",
+          "Disinfezione UV",
+          "Test qualità dell'acqua",
+          "Certificato dal Comune di Dubai"
+        ]
       },
-      "officeMoving": {
-        "title": "Traslochi uffici",
-        "description": "Riduci al minimo i tempi di inattività con i nostri efficienti servizi di trasloco aziendale.",
-        "features": ["Traslochi fuori orario"]
+      "acMaintenance": {
+        "title": "Manutenzione aria condizionata",
+        "description": "Mantieni la tua casa fresca con i nostri servizi esperti di riparazione e manutenzione climatizzazione.",
+        "features": [
+          "Pulizia filtri",
+          "Ricarica gas",
+          "Controllo compressore",
+          "Rilevamento perdite",
+          "Servizio emergenza disponibile"
+        ]
       },
-      "packing": {
-        "title": "Servizi di imballaggio",
-        "description": "Imballaggio professionale con materiali di qualità per proteggere i tuoi oggetti.",
-        "features": ["Materiali di qualità", "Imballatori esperti", "Sistema di etichettatura"]
+      "plumbing": {
+        "title": "Idraulica",
+        "description": "Dalle perdite alle nuove installazioni, i nostri idraulici si occupano di tutto.",
+        "features": [
+          "Riparazione perdite",
+          "Sblocco scarichi",
+          "Sostituzione rubinetti",
+          "Manutenzione pompe",
+          "Emergenza 24/7"
+        ]
       },
-      "assembly": {
-        "title": "Montaggio mobili",
-        "description": "Montaggio e smontaggio esperto di mobili e attrezzature.",
-        "features": ["Tutti i tipi di mobili", "Strumenti forniti", "Servizio rapido"]
+      "electrical": {
+        "title": "Elettricità",
+        "description": "Soluzioni elettriche sicure e affidabili per la tua casa o ufficio.",
+        "features": [
+          "Ricerca guasti",
+          "Aggiornamento quadro elettrico",
+          "Installazione luci",
+          "Riacclablaggio",
+          "Ispezioni sicurezza"
+        ]
       },
-      "cleaning": {
-        "title": "Pulizia post-trasloco",
-        "description": "Lascia il tuo vecchio posto immacolato con il nostro servizio di pulizia approfondita.",
-        "features": ["Pulizia approfondita", "Prodotti ecologici", "Pronto per la partenza", "Accettazione garantita"]
-      },
-      "constructionCleaning": {
-        "title": "Pulizia post-costruzione",
-        "description": "Servizi di pulizia professionale per cantieri edili e progetti di ristrutturazione.",
-        "features": ["Pulizia post-costruzione", "Rimozione detriti", "Pulizia approfondita", "Pronto per ispezione finale"]
-      },
-      "clearanceDisposal": {
-        "title": "Sgombero e smaltimento",
-        "description": "Servizi completi di sgombero e smaltimento per articoli e mobili indesiderati.",
-        "features": ["Rimozione articoli", "Smaltimento ecologico", "Opzioni di riciclaggio", "Sgombero completo"]
+      "handyman": {
+        "title": "Tuttofare",
+        "description": "Aiuto professionale per montaggio, riparazioni e manutenzione generale.",
+        "features": [
+          "Montaggio mobili",
+          "Supporto TV a muro",
+          "Posa quadri",
+          "Piccole riparazioni",
+          "Lavori di foratura"
+        ]
       }
     }
   },
@@ -114,7 +134,7 @@
     }
   },
   "footer": {
-    "description": "Servizi professionali di trasloco e imballaggio con prezzi trasparenti in tutta la Svizzera.",
+    "description": "Servizi professionali di trasloco e imballaggio con prezzi trasparenti in tutta la Dubai.",
     "services": "Servizi",
     "company": "Azienda",
     "contactUs": "Contattaci",
@@ -143,7 +163,7 @@
     "phone": "Telefono",
     "email": "E-mail",
     "locations": "Sedi",
-    "locationsText": "Hohenstieglen 2, 8152 Opfikon ZH",
+    "locationsText": "Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, U.A.E.",
     "businessHours": "Orari di apertura",
     "mondayFriday": "Lunedì - Venerdì",
     "saturdaySunday": "Sabato - Domenica",
@@ -187,7 +207,7 @@
       },
       "q3": {
         "question": "Quanto costa un trasloco?",
-        "answer": "I costi del trasloco variano in base alla distanza, al volume e ai servizi necessari. Forniamo prezzi trasparenti in anticipo in modo che tu sappia esattamente cosa pagherai. La maggior parte dei traslochi locali costa tra CHF 300-1.000."
+        "answer": "I costi del trasloco variano in base alla distanza, al volume e ai servizi necessari. Forniamo prezzi trasparenti in anticipo in modo che tu sappia esattamente cosa pagherai. La maggior parte dei traslochi locali costa tra AED 300-1.000."
       },
       "q4": {
         "question": "Posso ottenere aiuto con l'imballaggio?",
@@ -203,7 +223,7 @@
       },
       "q7": {
         "question": "Servite la mia zona?",
-        "answer": "Attualmente serviamo tutte le principali città della Svizzera, tra cui Zurigo, Ginevra, Basilea, Berna, Losanna e Lucerna. Inserisci i tuoi codici postali per verificare se serviamo la tua zona."
+        "answer": "Attualmente serviamo tutte le principali città della Dubai, tra cui Zurigo, Ginevra, Basilea, Berna, Losanna e Lucerna. Inserisci i tuoi codici postali per verificare se serviamo la tua zona."
       },
       "q8": {
         "question": "Posso riprogrammare il mio trasloco?",
@@ -395,21 +415,33 @@
       "sizes": {
         "studio": {
           "title": "Da 1 - 2,5 stanze",
-          "local": "CHF 300 - 450",
-          "distance": "CHF 520 - 700",
-          "features": ["1-2 membri del team", "Piccolo camion", "3-4 ore"]
+          "local": "AED 300 - 450",
+          "distance": "AED 520 - 700",
+          "features": [
+            "1-2 membri del team",
+            "Piccolo camion",
+            "3-4 ore"
+          ]
         },
         "twoBedroom": {
           "title": "Da 3 - 4,5 stanze",
-          "local": "CHF 450 - 700",
-          "distance": "CHF 880 - 1'200",
-          "features": ["2-3 membri del team", "Camion medio", "4-6 ore"]
+          "local": "AED 450 - 700",
+          "distance": "AED 880 - 1'200",
+          "features": [
+            "2-3 membri del team",
+            "Camion medio",
+            "4-6 ore"
+          ]
         },
         "threeFourBedroom": {
           "title": "5 stanze o più",
-          "local": "CHF 700 - 1,100",
-          "distance": "CHF 1'540 - 2'000",
-          "features": ["3-4 membri del team", "Grande camion", "6-8 ore"]
+          "local": "AED 700 - 1,100",
+          "distance": "AED 1'540 - 2'000",
+          "features": [
+            "3-4 membri del team",
+            "Grande camion",
+            "6-8 ore"
+          ]
         }
       }
     },
@@ -423,18 +455,33 @@
       "sizes": {
         "studio": {
           "title": "Da 1 - 2,5 stanze",
-          "price": "CHF 660 - 990",
-          "features": ["Pulizia approfondita", "Focus su cucina e bagno", "Prodotti ecologici", "Accettazione garantita"]
+          "price": "AED 660 - 990",
+          "features": [
+            "Pulizia approfondita",
+            "Focus su cucina e bagno",
+            "Prodotti ecologici",
+            "Accettazione garantita"
+          ]
         },
         "twoBedroom": {
           "title": "Da 3 - 4,5 stanze",
-          "price": "CHF 1'210 - 1'800",
-          "features": ["Pulizia approfondita completa", "Tutte le stanze incluse", "Pulizia finestre", "Pronto per la partenza"]
+          "price": "AED 1'210 - 1'800",
+          "features": [
+            "Pulizia approfondita completa",
+            "Tutte le stanze incluse",
+            "Pulizia finestre",
+            "Pronto per la partenza"
+          ]
         },
         "threeFourBedroom": {
           "title": "5 stanze o più",
-          "price": "CHF 2'240 - 2'800",
-          "features": ["Pulizia completa della proprietà", "Pulizia balcone/terrazza", "Pronto per ispezione finale", "Garanzia di soddisfazione"]
+          "price": "AED 2'240 - 2'800",
+          "features": [
+            "Pulizia completa della proprietà",
+            "Pulizia balcone/terrazza",
+            "Pronto per ispezione finale",
+            "Garanzia di soddisfazione"
+          ]
         }
       }
     },
@@ -447,10 +494,10 @@
         "cleaning": "Pulizia post-trasloco"
       },
       "prices": {
-        "packing": "CHF 120 - 240",
-        "unpacking": "CHF 120 - 240",
+        "packing": "AED 120 - 240",
+        "unpacking": "AED 120 - 240",
         "materials": "Gratuito",
-        "cleaning": "CHF 100 - 240"
+        "cleaning": "AED 100 - 240"
       }
     },
     "cta": {
@@ -462,7 +509,7 @@
   "aboutPage": {
     "hero": {
       "title": "Rendere i traslochi semplici",
-      "subtitle": "Abbiamo la missione di trasformare l'esperienza di trasloco fornendo servizi di trasloco professionali fidati in tutta la Svizzera."
+      "subtitle": "Abbiamo la missione di trasformare l'esperienza di trasloco fornendo servizi di trasloco professionali fidati in tutta la Dubai."
     },
     "stats": {
       "successfulMoves": "Traslochi riusciti",
@@ -474,7 +521,7 @@
       "title": "La nostra storia",
       "paragraph1": "Meronatic Technical Services è nato da una semplice osservazione: i traslochi non dovrebbero essere stressanti. Dopo aver sperimentato in prima persona le sfide del coordinamento dei traslochi, i nostri fondatori hanno capito che doveva esserci un modo migliore.",
       "paragraph2": "Abbiamo costruito Meronatic Technical Services per essere il servizio fidato che porta trasparenza, affidabilità e tranquillità in ogni trasloco. Mantenendo standard elevati e fornendo preventivi istantanei, abbiamo aiutato migliaia di famiglie e aziende a traslocare con fiducia.",
-      "paragraph3": "Oggi siamo orgogliosi di essere il principale fornitore di servizi di trasloco in Svizzera, offrendo servizi di trasloco professionali in tutto il paese. Ma stiamo solo iniziando."
+      "paragraph3": "Oggi siamo orgogliosi di essere il principale fornitore di servizi di trasloco in Dubai, offrendo servizi di trasloco professionali in tutto il paese. Ma stiamo solo iniziando."
     },
     "mission": {
       "title": "La nostra missione",
@@ -678,12 +725,12 @@
     },
     "furnitureLift": {
       "title": "Montamobili",
-      "description": "Il montamobili sarà installato quando necessario per 350 CHF."
+      "description": "Il montamobili sarà installato quando necessario per 350 AED."
     },
     "insurance": {
       "title": "Assicurazione",
       "description": "I danni causati ai vostri mobili o beni mobili da parte nostra sono assicurati fino all'importo massimo secondo la seguente regolamentazione. Si prega di notare che la nostra assicurazione paga solo il valore attuale dei beni danneggiati e non il loro valore nuovo.",
-      "coverage": "Le tariffe menzionate includono un'assicurazione di responsabilità civile professionale con una responsabilità fino a 10.000.000 CHF. La portata della copertura dell'assicurazione trasporti è per camion di trasloco fino a un massimo di 50.000 CHF.",
+      "coverage": "Le tariffe menzionate includono un'assicurazione di responsabilità civile professionale con una responsabilità fino a 10.000.000 AED. La portata della copertura dell'assicurazione trasporti è per camion di trasloco fino a un massimo di 50.000 AED.",
       "reporting": "Il cliente si impegna a segnalare il sinistro il giorno del trasloco, al più tardi 2 giorni dopo. Le segnalazioni non fatte in tempo non possono essere elaborate."
     },
     "cancellation": {
@@ -737,4 +784,3 @@
     "submit": "Invia"
   }
 }
-

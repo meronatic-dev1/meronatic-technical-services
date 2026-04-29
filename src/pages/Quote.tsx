@@ -117,28 +117,28 @@ const Quote = () => {
       // Dismiss loading toast
       toast.dismiss(loadingToast);
 
-      const bookingId = `MOV-${Date.now().toString().slice(-8)}`;
+      const bookingId = `MTS-${Date.now().toString().slice(-8)}`;
 
       // Store in localStorage
       localStorage.setItem("quoteRequest", JSON.stringify(formData));
 
-      // Calculate estimated price based on move size
+      // Calculate estimated price based on property type
       const priceMap: Record<string, number> = {
-        studio: 350,
-        "1bed": 550,
-        "2bed": 750,
-        "3bed": 1100,
-        "4bed+": 1500,
-        office: 2000,
+        studio: 180,
+        "1bed": 215,
+        "2bed": 315,
+        "3bed": 420,
+        "4bed+": 550,
+        office: 180,
       };
 
-      let basePrice = priceMap[formData.moveSize] || 750;
+      let basePrice = priceMap[formData.moveSize] || 180;
 
       // Add service costs
-      if (formData.packing) basePrice += 150;
-      if (formData.unpacking) basePrice += 100;
-      if (formData.boxes) basePrice += 80;
-      if (formData.cleaning) basePrice += 200;
+      if (formData.packing) basePrice += 180; // AC
+      if (formData.unpacking) basePrice += 180; // Plumbing
+      if (formData.boxes) basePrice += 180; // Electrical
+      if (formData.cleaning) basePrice += 205; // Cleaning
 
       const mockOffer = {
         id: 1,
@@ -378,7 +378,7 @@ const Quote = () => {
                 <div className="space-y-2">
                   <Label htmlFor="moveDate" className="flex items-center space-x-2">
                     <Calendar className="h-4 w-4 text-primary" />
-                    <span>{t("quotePage.step3.preferredMoveDate")} {t("common.required")}</span>
+                    <span>{t("quotePage.step3.preferredServiceDate")} {t("common.required")}</span>
                   </Label>
                   <Input
                     id="moveDate"
